@@ -2,6 +2,18 @@
 
 AI / ML engineering, platform delivery and research evidence presented with explicit maturity boundaries. The public landing page is designed for GitHub Pages; AWS engineering is complete and is not required to serve the portfolio.
 
+## Professional profile
+
+Adrian Peter Russell-Bishop is an interdisciplinary AI and systems-engineering professional combining an awarded MSc in Artificial Intelligence and Machine Learning, legal education, Qualified Teacher Status in Computer Science, prior BT Global Communications systems engineering and AI-assisted Python/Linux technical delivery. Exact certificate wording and award date are retained in the private claim register and are not asserted here.
+
+He uses AI coding agents as engineering tools while retaining responsibility for requirements, architecture, security boundaries, testing, evaluation, evidence and limitations. The strongest portfolio lanes are applied AI systems, AI governance and assurance, technical consultancy, quantitative model-risk research, resilient communications and educational AI.
+
+Recruiter entry point: [recruiter summary](recruiter/FINAL_RECRUITER_SUMMARY.md) · [role evidence matrix](recruiter/FINAL_ROLE_EVIDENCE_MATRIX.md) · [CV bullets](recruiter/FINAL_CV_BULLETS.md)
+
+Research entry point: [four flagship laboratories](research/index.md). The
+research pages distinguish implemented engineering, copied baseline tests,
+synthetic experiments, pilots and confirmatory studies.
+
 [![CI](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/workflows/quality.yml/badge.svg)](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/workflows/quality.yml)
 
 ## What this portfolio demonstrates
