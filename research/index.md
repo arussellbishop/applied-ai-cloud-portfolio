@@ -56,6 +56,8 @@ sanitised technical evidence, not as completed doctoral research.
 
 ## Nine-priority supervisor map
 
+See the [full nine-project evidence overview](priority-projects.md).
+
 | Priority | Portfolio evidence | Current boundary |
 |---|---|---|
 | PBX/Asterisk secure communications | Asterisk, SIP, TLS/SRTP, recovery and synthetic call acceptance | Current AUT and physical handset checks pending |
