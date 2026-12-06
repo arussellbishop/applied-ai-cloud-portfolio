@@ -50,6 +50,16 @@ currently claims doctoral originality.
 4. Financial HMM model risk — awarded MSc evidence and clean replay preserved;
    post-MSc replication is isolated from the submission.
 
+### Strong AUT technical evidence
+
+- [Secure PBX and telecommunications systems](pbx-secure-communications.md)
+- [Communications Lab](communications-lab.md)
+- [Network Security Lab](network-security-lab.md)
+
+These are strong professional and research foundations with explicit current
+AUT acceptance gates. Their remaining checks require AUT access; no unsupported
+carrier-scale or production claims are made.
+
 ### Focused doctoral-candidate proposals
 
 - [Autonomous AI verification proposal](phd-candidate-autonomous-verification.md)

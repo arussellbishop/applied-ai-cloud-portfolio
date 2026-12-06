@@ -12,7 +12,8 @@ transfer fixtures.
 
 **Evidence:** Sanitised AUT acceptance summaries and historical test receipts.
 
-**Status:** Substantially evidenced local demonstrator.
+**Status:** STRONG technical and commercial evidence; current acceptance gate
+pending.
 
 **Remaining:** Current AUT service check, handset/audio, reboot persistence,
 attended transfer, call forwarding and any external-trunk validation.
@@ -25,8 +26,7 @@ positioning, timing and offline communications fixtures.
 **Evidence:** AUT research and acceptance records, software simulations and
 sanitised stage evidence.
 
-**Status:** Partial communications research laboratory with substantial
-software evidence.
+**Status:** STRONG software/research foundation; hardware acceptance pending.
 
 **Remaining:** Live interfaces, calibrated RF measurements, hardware tests,
 physical recovery and independent acceptance.
@@ -38,7 +38,7 @@ evidence integration, security dashboards and resilience fixtures.
 
 **Evidence:** AUT security and cross-lab acceptance summaries.
 
-**Status:** Substantially implemented defensive demonstrator.
+**Status:** STRONG defensive engineering demonstrator; live acceptance pending.
 
 **Remaining:** Current telemetry, live host probes, deployed failure tests,
 supplier review and independent operational validation.
@@ -50,7 +50,7 @@ approval boundaries, evidence ledgers and offline/recovery workflows.
 
 **Evidence:** Sanitised AUT evidence and acceptance summaries.
 
-**Status:** Substantial governed prototype.
+**Status:** STRONG governed prototype and interdisciplinary research candidate.
 
 **Remaining:** Current dependency checks, handset/audio quality, approved corpus
 validation and production-scale evidence.
@@ -65,8 +65,8 @@ professional-review states.
 RF 73.4553%; signature-group stress test 51.0688%; Python/OPA 5/5; formal 4/4;
 RuleScan 35/35.
 
-**Status:** Substantially complete local professional demonstrator and active
-doctoral application candidate.
+**Status:** STRONG local professional demonstrator and active doctoral
+application candidate.
 
 **Remaining:** Official dataset equivalence, timestamps/session identifiers,
 provider ground truth, legal/practitioner review and external validation.
@@ -80,7 +80,7 @@ risk/coverage reporting.
 **Evidence:** 120/40 historical pilots, 48-case non-circular fixture,
 40-case held-out descriptive report and shared-interface tests.
 
-**Status:** Strong pilot-design and principal doctoral-candidate foundation.
+**Status:** STRONG pilot-design and principal doctoral-candidate foundation.
 
 **Remaining:** Independently executed task outcomes, stronger baselines,
 calibration and confirmatory evaluation.
@@ -92,7 +92,7 @@ records, 60-case suite, rendering validator and adjudication evaluator.
 
 **Evidence:** 60/60 cases and unique IDs; representation checks pass.
 
-**Status:** Strong professional demonstrator; revised research candidate.
+**Status:** STRONG professional demonstrator and potential doctoral candidate.
 
 **Remaining:** Ethics route, independent human adjudication, inter-rater
 agreement and effectiveness metrics.
@@ -104,7 +104,7 @@ negative findings, SHAP surrogate audit and isolated post-MSc runner.
 
 **Evidence:** Frozen 857-row weekly dataset, verified hash and clean replay.
 
-**Status:** Strongest existing empirical foundation and complementary research
+**Status:** STRONGEST existing empirical foundation and potential doctoral
 candidate.
 
 **Remaining:** Lawful new data, locked post-MSc replication and distinct
@@ -117,7 +117,7 @@ threats-to-validity register and supervisor decision questions.
 
 **Evidence:** Local supervisor review pack and reproducible evidence index.
 
-**Status:** Ready for supervisor scrutiny.
+**Status:** STRONG supervisor-selection package.
 
 **Remaining:** Supervisor selection of principal direction, research-gap
 challenge, feasibility decision and future ethics/data route.
