@@ -54,3 +54,32 @@ Third-party attribution: RuleScan is referenced as an unmodified GPLv3
 research dependency; no upstream source or policy files are redistributed in
 this page. The 5G-NIDD paper and metadata are cited by DOI under CC BY 4.0;
 raw dataset files are not published.
+
+## What this project is, and what it is not
+
+This is a computational-law and security-assurance research demonstrator. It
+does not apply the Regulations to a real telecommunications provider, issue a
+legal opinion, certify compliance, report a statutory breach or claim that a
+PBX laboratory is equivalent to a national 5G network. The legislation is
+real, but the regulatory scenarios are controlled research cases and the
+available 5G observations are from a provenance-labelled derivative dataset.
+The PBX and communications laboratory provide an additional controlled
+technical test environment for secure communications and evidence handling.
+
+## Limitations and practical routes to overcome them
+
+| Limitation or objection | Why it matters | Practical research solution |
+|---|---|---|
+| Kaggle derivative is not proven equivalent to the official fields-preserved archive | Results cannot be described as official-dataset replication | Retain the current pilot as derivative-data evidence; later obtain the official archive or document a reproducible equivalence comparison if access becomes available |
+| No validated timestamps, sessions or capture identifiers | Temporal, session-independent and carrier-scale claims would be unsupported | Restrict current claims to row/duplicate-aware experiments; use a validated sequence-bearing dataset in a later study |
+| Provider applicability and security-critical-function scope are unknown | A flow label cannot establish that Regulation 6 applies to a particular entity or function | Keep the output `UNCERTAIN_APPLICABILITY`; add a provider/equipment inventory fixture when a supervisor or partner can supply an authorised scenario |
+| Synthetic regulatory cases are not legal validation | Passing rules tests shows implementation consistency, not that the interpretation is legally correct | Preserve source citations, formalise assumptions, and obtain qualified legal/telecommunications review at the proposal or ethics-approved validation stage |
+| PBX evidence is controlled laboratory evidence | It demonstrates mechanisms and evidence handling, not public-network regulatory conformity | Use it as a reproducible testbed and explicitly label the boundary between lab evidence and provider evidence |
+| ML attack classification is not regulatory compliance | A detected attack does not prove a statutory breach, and a missed attack does not prove compliance | Maintain separate technical, evidence-sufficiency and regulatory-review states with professional escalation |
+| Calibration and abstention are distribution-specific | Confidence values may not transfer to another network or attack distribution | Report calibration only on locked evaluation data and test transfer under separately defined distributions |
+| Regulation 6 formalisation is researcher-created | The encoding is an interpretation, not the statute itself | Preserve the exact statutory source, version, assumptions, exceptions and review status beside every formal rule |
+| Doctoral originality is not yet established | A working demonstrator and passing tests do not prove new knowledge | Complete the literature challenge and compare the proposed method against credible assurance and computational-law baselines |
+
+These are bounded validity conditions, not reasons to abandon the project. They
+define the claims that are currently supported and the experiments or review
+needed to extend them.

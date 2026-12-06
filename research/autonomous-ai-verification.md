@@ -47,3 +47,14 @@ executed tasks and stronger selective-prediction baselines.
 Confirm the independent execution environment, ground-truth protocol,
 comparative baselines, calibration measures and acceptable definition of
 evidence independence.
+
+## Limitations and routes to resolution
+
+This is not a claim that the agent is safe or that the pilot establishes
+doctoral originality. The current cases are controlled synthetic fixtures and
+some evidence signals are linked to the fixture design. That limitation can be
+addressed by independently authored task specifications, separately executed
+outcomes, blinded evaluation partitions and stronger selective-prediction or
+runtime-verification baselines. The required work is methodological validation,
+not a requirement to deploy the system in a live production environment before
+supervisor review.
