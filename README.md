@@ -1,10 +1,19 @@
-# Applied AI & Cloud Engineering Portfolio
+# Applied AI, Computational Law & Trustworthy Intelligent Systems
 
-AI / ML engineering, platform delivery and research evidence presented with explicit maturity boundaries. The public landing page is designed for GitHub Pages; AWS engineering is complete and is not required to serve the portfolio.
+Applied AI, agentic systems, regulatory assurance and telecommunications
+engineering evidence presented through one recruiter- and supervisor-facing
+portfolio. Each project is labelled as implemented engineering, executed test,
+synthetic pilot, preliminary real-data evaluation or proposed research.
 
 ## Professional profile
 
-Adrian Peter Russell-Bishop is an interdisciplinary AI and systems-engineering professional combining an awarded MSc in Artificial Intelligence and Machine Learning, legal education, Qualified Teacher Status in Computer Science, prior BT Global Communications systems engineering and AI-assisted Python/Linux technical delivery. Exact certificate wording and award date are retained in the private claim register and are not asserted here.
+Adrian Peter Russell-Bishop is an interdisciplinary AI and systems-engineering
+professional combining an awarded MSc in Artificial Intelligence and Machine
+Learning, Graduate Diploma in Law, BSc (Hons) Business Information Science,
+Postgraduate Diploma in Network Security, Qualified Teacher Status in Computer
+Science, prior BT Global Communications systems engineering and AI-assisted
+Python/Linux technical delivery. Award dates are omitted where documentary
+verification remains pending.
 
 He uses AI coding agents as engineering tools while retaining responsibility for requirements, architecture, security boundaries, testing, evaluation, evidence and limitations. The strongest portfolio lanes are applied AI systems, AI governance and assurance, technical consultancy, quantitative model-risk research, resilient communications and educational AI.
 
@@ -14,6 +23,12 @@ Research entry point: [four flagship laboratories](research/index.md). The
 research pages distinguish implemented engineering, copied baseline tests,
 synthetic experiments, pilots and confirmatory studies.
 
+Navigation: [Recruiters and employers](recruiter/FINAL_RECRUITER_SUMMARY.md) ·
+[PhD supervisors and research](research/index.md) ·
+[Technical evidence](evidence/final/README.md) ·
+[Architecture](architecture/diagrams/README.md) ·
+[Qualifications and training](docs/CERTIFICATIONS_AND_TRAINING.md)
+
 [![CI](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/workflows/quality.yml/badge.svg)](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/workflows/quality.yml)
 
 ## What this portfolio demonstrates
@@ -21,7 +36,12 @@ synthetic experiments, pilots and confirmatory studies.
 - Python/FastAPI application validation and Docker/Linux runtime security.
 - GitHub Actions CI/CD, restricted deployment credentials, blue/green switching and tested recovery.
 - Terraform modules and cloud architecture: **AWS implemented; Azure/GCP validated references, not deployed**.
-- Agent-assisted operations, computer vision/autonomous-systems prototypes and quantitative ML research, with evidence maturity stated separately.
+- Agentic AI orchestration, coding-agent failover, evidence verification and governed tool use.
+- Secure telecommunications engineering: Asterisk, SIP, TLS/SRTP, voice agents, recovery and sanitised AUT evidence.
+- AI governance, ISO/IEC 42001-aligned assurance, computational law and regulatory evidence traceability.
+- Financial HMM/model-risk research with walk-forward evaluation, leakage controls and negative findings.
+- Hybrid Legal AI and 5G intrusion-analysis research using a Kaggle-derived `Combined.csv` preliminary dataset.
+- AI-assisted software delivery with explicit human responsibility for requirements, architecture, security, testing and evaluation.
 - Cost-aware placement: a small cloud application/control plane and local heavy compute.
 
 **Target roles:** AI Engineer · Machine Learning Engineer · Agentic AI Engineer · AI Platform / MLOps Engineer · Cloud / Platform Engineer · AI / Cloud Solutions Architect
@@ -36,6 +56,10 @@ synthetic experiments, pilots and confirmatory studies.
 | [Quantitative Intelligence](case-studies/quantitative-intelligence.md): defensible regime research | HMM, temporal controls, evaluation/rejection registries | Historical train-only/prefix-inference records and negative results | No returns claim; incomplete source-only reproduction |
 | [Cloud / Multi-Cloud Platform](case-studies/aws-cloud-architecture.md): verifiable, recoverable releases | Lightsail, Docker, Caddy, GitHub CI and Terraform references | Measured zero observed interruption; isolated unhealthy candidate; rollback evidence | Single host; HTTP only; Azure/GCP undeployed |
 | [AWS AI / Cloud Capstone](aws-capstone/FINAL_VALIDATION.md): governed cloud validation | GitHub OIDC, least privilege, exact-SHA CI, security and cost guardrails | Final sanitized validation and stability records | No new recurring capstone cost; no retained inference workload |
+| [AiOS and agent verification](case-studies/ai-operating-system.md): resilient governed agent delivery | Linux/SSH/tmux, provider failover, evidence routing and recovery controls | Historical failover records, controlled pilots and shared verification tests | Independent task outcomes and scientific generalisation remain open |
+| [Secure AUT telecommunications](research/hybrid-legal-ai-5g.md): secure communications and regulatory evidence | Asterisk/SIP, TLS/SRTP, voice AI, FourC governance and sanitised AUT evidence | Checksum-verified sanitised evidence and acceptance records | No carrier-grade, provider-compliance or unrestricted-production claim |
+| [Hybrid Legal AI and 5G assurance](research/hybrid-legal-ai-5g.md): connect network observations to bounded regulatory reasoning | RF/ML evidence, uncertainty, provenance, OPA/Z3 and Regulation 6 demonstrator | Preliminary Kaggle derivative evaluation and five controlled regulatory scenarios | Dataset is not proven official-archive equivalent; legal interpretation requires review |
+| [Financial HMM model risk](research/financial-model-risk.md): reliable regime evaluation | HMM, baselines, walk-forward controls and SHAP audit | Frozen MSc/Financial Lab evidence and model-risk findings | New replication is gated by SHAP provenance reconciliation |
 | [Private AI Governance Workstation](case-studies/private-ai-governance-workstation.md): offline evidence-linked governance and assurance | Bootable local Linux, Ollama, hybrid FTS5/embedding RAG, source metadata and governance evidence model | 11 source records, 305 indexed chunks, 305 embeddings and controlled hybrid validation | Local prototype; encryption, portability and expanded evaluation remain gates before real client data |
 | [ISO/IEC 42001 AIMS & AI Assurance Demonstrator](projects/iso42001-aims/README.md): synthetic end-to-end governance and audit evidence | EduAssist AI Ltd fictional organisation, six-system inventory, reproducible ML/fairness/drift tests, legal/standards registers, audit, CAPA and management review | Linked evidence graph, deterministic technical outputs, CI quality checks and certification-readiness simulation | Public synthetic demonstrator; not certification, legal advice or real client work |
 

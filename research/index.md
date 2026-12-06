@@ -1,5 +1,9 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+This is the academic and professional research entry point for the portfolio.
+It is intended to be readable by a recruiter, technical employer or PhD
+supervisor without requiring inspection of every repository.
+
 ## Recruiters
 
 Four laboratories demonstrate governed agentic engineering, AI assurance,
@@ -14,6 +18,17 @@ synthetic tests were executed and passed locally. Imported, reproduced,
 executed and passed evidence is kept distinct; these are not interchangeable
 scientific results.
 
+The current AiOS-controlled research checks pass for the shared verification
+interface, Financial Lab integrity, computational-law Python/formal checks and
+P1 risk/coverage regeneration. P1 results remain synthetic; P2 rendering and
+adjudication tools validate representation only; and post-MSc HMM execution is
+isolated from the frozen MSc evidence.
+
+The strongest additional engineering evidence is the AUT telecommunications
+platform: secure Asterisk/SIP/TLS/SRTP work, conversational voice AI, FourC
+governed ingestion, cybersecurity, resilience and AI governance. Public-facing
+descriptions use sanitised summaries only.
+
 ## Supervisors
 
 The first three programmes remain doctoral working options. Hybrid Legal AI is
@@ -21,7 +36,61 @@ also an active proposed doctoral research direction, pending official
 fields-preserved 5G-NIDD acquisition and integrity verification. No programme
 currently claims doctoral originality.
 
-## Current direction
+### Supervisor review route
 
-Advance independently reproducible pilots, preserve negative findings, resolve
-data/licence/ethics gates and publish only approved, sanitised evidence.
+1. Autonomous AI verification — principal methodological candidate; synthetic
+   pilots and verification tooling exist, but independent execution outcomes
+   remain required.
+2. Hybrid Legal AI and 5G assurance — working interdisciplinary demonstrator;
+   preliminary derivative-data results and five bounded regulatory scenarios
+   are available, but official dataset equivalence and provider/legal
+   validation remain open.
+3. AI governance assurance — synthetic evidence-led demonstrator; human
+   adjudication and ethics approval remain outstanding.
+4. Financial HMM model risk — awarded MSc evidence and clean replay preserved;
+   post-MSc replication is isolated from the submission.
+
+Secure AUT communications, PBX, resilience and Network Security Lab evidence
+provide application context and engineering support. They are presented as
+sanitised technical evidence, not as completed doctoral research.
+
+## Nine-priority supervisor map
+
+| Priority | Portfolio evidence | Current boundary |
+|---|---|---|
+| PBX/Asterisk secure communications | Asterisk, SIP, TLS/SRTP, recovery and synthetic call acceptance | Current AUT and physical handset checks pending |
+| Communications Lab | DTN, mesh, LoRa/RF, framing, positioning, timing and resilience evidence | Hardware/live-interface acceptance pending |
+| Network Security Lab | Segmentation, passive monitoring, security evidence and resilience fixtures | Current telemetry and independent operational checks pending |
+| FourC/voice/resilience | Governed ingestion, retrieval, voice bridge, ASR/TTS and recovery evidence | Current dependency and handset checks pending |
+| Computational law/5G | Preliminary derivative-data ML, uncertainty, OPA/Z3 and Regulation 6 demonstrator | Official archive equivalence, provider context and legal review pending |
+| Autonomous AI verification | Verification interface, synthetic pilots, leakage checks and abstention analysis | Independent task outcomes pending |
+| AI governance assurance | Synthetic AIMS evidence chain, 60-case suite and adjudication tooling | Ethics and human adjudication pending |
+| Financial HMM model risk | Awarded MSc HMM, clean replay, negative findings and isolated post-MSc runner | Fresh lawful data required for new replication |
+| PhD supervisor portfolio | Four research dossiers and evidence-linked decision questions | Supervisor selects direction; no originality claim made |
+
+## Current programme status
+
+Advance all four programmes independently, preserve negative findings, resolve
+data/licence/ethics gates and publish only approved, sanitised evidence. The
+principal doctoral direction remains undecided pending supervisor assessment;
+no programme is presented as selected or accepted.
+
+The four programmes are not a single completed thesis. They are separate
+research candidates with shared evidence-verification methods and explicit
+limitations.
+
+## Five commercial pathways
+
+1. AI governance, assurance and regulatory technology.
+2. Agentic AI and intelligent systems engineering.
+3. Secure telecommunications and AI integration.
+4. Computational law and cybersecurity.
+5. Financial machine learning and model risk.
+
+## Dataset boundary
+
+The current 5G work uses a Kaggle `Combined.csv` derivative accepted for
+preliminary research and demonstration. It matches the published row-count and
+class profile, but byte-equivalence to the official fields-preserved archive is
+not established. Temporal, session-independent, provider-level and legal
+compliance claims are therefore outside scope.
