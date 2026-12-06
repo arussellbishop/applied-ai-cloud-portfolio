@@ -50,6 +50,16 @@ currently claims doctoral originality.
 4. Financial HMM model risk — awarded MSc evidence and clean replay preserved;
    post-MSc replication is isolated from the submission.
 
+### Focused doctoral-candidate proposals
+
+- [Autonomous AI verification proposal](phd-candidate-autonomous-verification.md)
+- [5G computational-law proposal](phd-candidate-5g-computational-law.md)
+
+These two proposals state the candidate contribution, end-to-end method,
+existing evidence, unresolved validation, supervision needs and practical
+solutions to the known limitations. They are prepared for supervisor
+assessment, not presented as already accepted doctoral research.
+
 Secure AUT communications, PBX, resilience and Network Security Lab evidence
 provide application context and engineering support. They are presented as
 sanitised technical evidence, not as completed doctoral research.
