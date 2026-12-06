@@ -60,6 +60,9 @@ These are strong professional and research foundations with explicit current
 AUT acceptance gates. Their remaining checks require AUT access; no unsupported
 carrier-scale or production claims are made.
 
+See the [nine-project completion roadmap](nine-project-completion-roadmap.md)
+for the exact remaining work, dependencies and acceptance boundaries.
+
 ### Focused doctoral-candidate proposals
 
 - [Autonomous AI verification proposal](phd-candidate-autonomous-verification.md)
