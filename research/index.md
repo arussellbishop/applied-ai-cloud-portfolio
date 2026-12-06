@@ -54,11 +54,16 @@ currently claims doctoral originality.
 
 - [Autonomous AI verification proposal](phd-candidate-autonomous-verification.md)
 - [5G computational-law proposal](phd-candidate-5g-computational-law.md)
+- [FourC resilient voice-AI proposal](phd-candidate-fourc-resilient-voice-ai.md)
+- [AI governance assurance proposal](phd-candidate-governance-assurance.md)
+- [Financial HMM model-risk proposal](phd-candidate-financial-model-risk.md)
 
-These two proposals state the candidate contribution, end-to-end method,
-existing evidence, unresolved validation, supervision needs and practical
-solutions to the known limitations. They are prepared for supervisor
-assessment, not presented as already accepted doctoral research.
+These proposals state the candidate contribution, end-to-end method, existing
+evidence, unresolved validation, supervision needs and practical solutions to
+known limitations. They are prepared for supervisor assessment, not presented
+as already accepted doctoral research. The supervisor can now select from five
+credible doctoral directions rather than being limited to two preselected
+options.
 
 Secure AUT communications, PBX, resilience and Network Security Lab evidence
 provide application context and engineering support. They are presented as
