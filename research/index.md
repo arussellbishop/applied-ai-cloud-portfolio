@@ -65,6 +65,8 @@ for the exact remaining work, dependencies and acceptance boundaries.
 
 ### Focused doctoral-candidate proposals
 
+See the [six-candidate supervisor readiness tracker](phd-review-readiness.md) for current evidence boundaries and outstanding review deliverables.
+
 - [Autonomous AI verification proposal](phd-candidate-autonomous-verification.md)
 - [Persistent autonomous AI and cross-domain discovery proposal](phd-candidate-cross-domain-discovery.md) — exploratory candidate, distinct from task-completion verification.
 - [5G computational-law proposal](phd-candidate-5g-computational-law.md)
@@ -101,12 +103,12 @@ See the [full nine-project evidence overview](priority-projects.md).
 
 ## Current programme status
 
-Advance all four programmes independently, preserve negative findings, resolve
+Advance all six candidate programmes independently, preserve negative findings, resolve
 data/licence/ethics gates and publish only approved, sanitised evidence. The
 principal doctoral direction remains undecided pending supervisor assessment;
 no programme is presented as selected or accepted.
 
-The four programmes are not a single completed thesis. They are separate
+The six candidate programmes are not a single completed thesis. They are separate
 research candidates with shared evidence-verification methods and explicit
 limitations.
 
