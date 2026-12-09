@@ -5,7 +5,7 @@ Updated 2026-12-09. Based on the six proposal pages, research index and nine-pro
 | Candidate | Evidence currently reported | Next review deliverable | External or execution dependency |
 |---|---|---|---|
 | [Autonomous verification](phd-candidate-autonomous-verification.md) | Imported failover records; synthetic pilots | AV-01 protocol drafted; expand recent literature and independently author cases | Isolated outcome runner and sealed held-out cases |
-| [Cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Proposal only | Prior-art matrix and matched-budget transfer pilot | AiOS/AUT reliability acceptance |
+| [Cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Proposal and four source-record checks; CD-01 not executed | Extend recent literature; independently author and seal transfer fixtures | AiOS/AUT reliability acceptance; independent oracle and budget approval |
 | [5G computational law](phd-candidate-5g-computational-law.md) | Preliminary derivative ML; bounded executed rule checks reported | Clause traceability and competing-method protocol | Official archive for temporal claims; legal review |
 | [FourC voice AI](phd-candidate-fourc-resilient-voice-ai.md) | Prototype and historical engineering evidence | Failure taxonomy, literature and controlled recovery protocol | AUT dependency/audio acceptance |
 | [Governance assurance](phd-candidate-governance-assurance.md) | Synthetic 60-case evaluation reported | Blinded answer-key and review effectiveness protocol | Independent adjudication; ethics if participants |
@@ -18,5 +18,7 @@ Evidence labels: proposed (not executed), imported (not independently reproduced
 
 ## Progress log
 - 2026-12-09: AV-01 proposed independent-outcome pilot and three literature anchors added to autonomous verification proposal (commit f53eded549ac3270217bb8b070469cad6e01bfd7). No new experiments executed.
-- Next rotation: cross-domain discovery prior art and bounded transfer protocol, then 5G, FourC, governance and finance, unless a shared blocker takes priority.
+- Next rotation: 5G clause traceability, then FourC, governance and finance, unless a shared blocker takes priority.
 - Local engineering: finish deadline/failover reporting, explicit workspace binding and isolation, productive failover and durable bounded supervision before autonomous multi-project execution. No local jobs launched. Existing research-watch and email outputs not inspected in this pass; do not duplicate their monitoring.
+
+- 2026-12-09: CD-01 prior-art comparison, typed abstraction specification, matched-budget six-arm transfer pilot and bounded handoff added (commit 0c03f3a5a018c24c95568249950160cf1bd40163). Four source records checked; no experiments executed. Existing watch/email outputs not inspected; no duplicate monitoring performed.
