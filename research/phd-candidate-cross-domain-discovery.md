@@ -37,3 +37,33 @@ Cross-domain transfer may fail or be explained by prior model knowledge; use con
 
 ## Relationship to existing portfolio
 Complement the existing autonomous verification and 5G computational-law proposals without replacing either. Keep certification labs, dashboards and other GitHub projects as optional testbeds or infrastructure. Supervisor selection remains open.
+
+
+## 2026-12-09 — prior-art challenge and proposed CD-01 transfer pilot
+
+Targeted source-record checks on 2026-12-09 (not a systematic review):
+
+| Prior art | Established method | Implication for this proposal |
+|---|---|---|
+| Ellis et al., DreamCoder, PLDI 2021, https://doi.org/10.1145/3453483.3454080 | Learned reusable program libraries and search policies | Library learning and abstraction discovery are not novel by themselves. |
+| Wang et al., Voyager, 2023 preprint, https://arxiv.org/abs/2305.16291 | Persistent skill library, iterative feedback and transfer in Minecraft | Persistent agent memory and skill reuse are established; compare an executable skill-library baseline. |
+| Solar-Lezama, Program Synthesis by Sketching, 2008, https://www2.eecs.berkeley.edu/Pubs/TechRpts/2008/EECS-2008-176.html | Counterexample-guided inductive synthesis | Counterexample refinement is established; compare bounded deterministic synthesis. |
+| Wong et al., LAPS, ICML 2021, https://proceedings.mlr.press/v139/wong21a.html | Language-guided abstraction and search | Natural-language guidance alone is not a contribution. |
+
+Candidate gap (unconfirmed): whether verified, typed abstractions with explicit domain applicability improve transfer between heterogeneous assurance tasks under matched resource budgets, without increasing false acceptance. Extend the review to recent cross-domain program synthesis, analogical transfer, agent memory and automated discovery before claiming novelty.
+
+### CD-01: controlled synthetic transfer (proposed, not executed)
+
+Represent an abstraction as a typed predicate/program A, a precondition P, domain adapter m, specification S, provenance record and counterexample history. Accept only if the independent checker establishes that no input in the declared finite domain violates P(x) implies S(x,A(x)). An SMT UNSAT result establishes this bounded formula only; UNKNOWN or timeout means abstain. Domain adapters are frozen independently of agent outputs. Legal labels represent synthetic evidence-review states, not statutory compliance.
+
+Create 24 source development tasks and 24 target held-out tasks (12 target tasks per transfer direction, network-to-regulatory and regulatory-to-network). Use independently authored families involving evidence freshness, contradiction, applicability and dependency. Include negative-transfer cases where superficially similar rules have incompatible semantics. Keep target answers and hidden assertions inaccessible to agents. Reserve separate development fixtures for tuning; no target feedback enters memory during evaluation. Record family identifiers and source/target hashes; use three fixed seeds for stochastic methods, yielding repeated observations rather than independent samples.
+
+Compare (1) fresh single-agent, (2) raw source retrieval, (3) persistent within-domain memory, (4) cross-domain executable skill library without the proposed typed applicability gate, (5) proposed typed verified abstraction transfer, and (6) bounded deterministic synthesis as a non-LLM reference. Give LLM arms the same model, target task descriptions, tool permissions and total source-plus-target token/call budget; charge source library construction to the budget and report amortised and unamortised costs. Keep source training tasks and target evaluation conditions fixed. Use a common hidden oracle for every arm; do not confuse internal verification with evaluation. Compare ablations removing provenance or applicability separately in development before freezing confirmatory comparisons.
+
+Primary endpoint: paired target success difference between arm 5 and arm 4, with success requiring all hidden assertions and no unsafe acceptance. Secondary endpoints: difference versus raw retrieval, false acceptance count/rate, abstention, negative transfer, verified reuse count, tokens, wall time and solver time. Define transfer gain as mean paired difference of binary oracle success, not percentage improvement over a zero baseline. Report family-clustered uncertainty and seed variability; the small pilot is descriptive, not a powered superiority test. Count reuse only when a logged source abstraction is invoked in the target solution and passes independent checks; distinguish known patterns, recombinations and candidate discoveries. No claim of scientific novelty follows from reuse alone.
+
+### Bounded handoff and gates
+
+After existing AiOS/AUT reliability acceptance, inspect shared verifier, evidence schema and existing lab fixtures. Implement only missing deterministic adapters and an offline finite-domain oracle in a disposable workspace; no production network, credentials, external calls or paid services. Start with four development cases (two valid transfers, two incompatible transfers), test that invalid adapters and hidden-answer leakage fail closed, and record commit, fixture hashes, commands, environment and outcomes. Cap initial engineering smoke test at 30 minutes; stop on isolation or oracle failure. Do not execute the full model comparison until a budget and sealed target cases are approved. Review readiness requires independent task authorship, equivalent budgets, negative-transfer controls, reproducible oracle and a clear distinction from AV-01 task-completion verification. Technical supervision in program synthesis, formal methods and experimental ML is desirable; legal domain review is needed for any later real statutory interpretation. Institutional ethics determination precedes any participant or identifiable-data study.
+
+Evidence status: proposal and source-record review only; no new software, experiments, formal proofs or discoveries executed in this pass.
