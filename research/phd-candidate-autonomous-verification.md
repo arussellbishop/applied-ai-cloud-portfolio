@@ -82,3 +82,25 @@ separate execution outcomes. Circular evidence is addressed by leakage checks
 and blinded partitions. Low coverage is reported as a risk-coverage trade-off,
 not hidden by optimising thresholds. Novelty is treated as a hypothesis until
 the competing-method review and experiments support it.
+
+
+## 2026-12-09 — literature anchors and proposed independent-outcome protocol
+
+Source records checked on 2026-12-09 (initial targeted search, not systematic review):
+- Geifman and El-Yaniv (2017), [Selective Classification for Deep Neural Networks](https://papers.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html), NeurIPS 30. Reject-option risk/coverage is established prior art; compare a confidence threshold rather than claiming abstention as novel.
+- Leucker and Schallhart (2009), [A brief account of runtime verification](https://doi.org/10.1016/j.jlap.2008.08.004), JLAP 78(5), 293–303. Runtime monitoring and contract enforcement are established; compare a specification monitor with the same available evidence.
+- Jimenez et al. (2024), [SWE-bench](https://doi.org/10.48550/arXiv.2310.06770), ICLR. Executable task evaluation is established; the proposed question concerns decisions under degraded observations, not invention of executable benchmarks.
+
+Candidate gap: does provenance-aware selective completion outperform strong evidence-matched monitors and confidence-based rejection when evidence sources are dependent or corrupted? This is a falsifiable question, not a demonstrated literature gap. Search recent agent evaluation, process supervision, conformal risk control and runtime assurance before finalising novelty.
+
+### Proposed pilot AV-01 (not executed)
+Use 24 independently authored disposable software tasks (12 development, 12 held-out), grouped by task family so variants cannot cross partitions. Balance intended successful and unsuccessful outcomes within each partition. Generate actual outcomes by applying pre-specified correct and incorrect changes in isolated temporary workspaces; an independent runner executes hidden assertions and records binary truth Y. Invalid oracle runs are separately reported, never treated as failure or success. Present six evidence conditions per outcome: clean, missing, stale, contradictory, duplicated/correlated and misleading success receipt. This gives 144 planned observations, not 144 independent tasks. Freeze manifests and hashes before evaluation; hide truth and oracle logs from all decision methods.
+
+Compare exit-code, self-report, quorum, provenance-only, evidence-matched deterministic monitor, confidence-threshold selective predictor and proposed provenance-aware selective verifier. Use identical evidence per paired comparison; a full-information oracle is a ceiling, not a competing deployable method. Tune only on development tasks. No threshold changes after held-out inspection.
+
+For accepted-completion indicator A and independent truth Y, report false completion count sum(A*(1-Y)), acceptance coverage sum(A)/N, selective false-completion risk sum(A*(1-Y))/sum(A), and true completion recall sum(A*Y)/sum(Y). Risk is undefined if no tasks accepted. Report rejection and abstention separately, calibration (Brier score for estimated P(Y=1)), latency and resource overhead. Compare risk at matched coverage; cluster uncertainty by original task family, not evidence variant. Pilot estimates are descriptive; use them to plan a larger independent study, not to claim statistical superiority.
+
+### Bounded engineering handoff
+After AiOS/AUT reliability acceptance, audit existing verifier and test harness before implementing anything. Use a disposable local workspace with network disabled, no credentials or production targets. First implement deterministic oracle separation and manifest validation; verify deliberate leakage and invalid-oracle cases are rejected. Run only development fixtures initially, record exact command, commit, seed, environment, exit status and output hashes. Proposed cap: 30 minutes and no paid calls; stop on isolation failure or missing independent labels. Held-out cases must be authored or reviewed separately and sealed before execution. No local execution is authorised by this document.
+
+Acceptance for pilot readiness: reproducible oracle, disjoint task families, complete evidence-condition matrix, all methods receive equivalent evidence, no truth leakage, and metrics independently recomputable from sanitised records. A null result or lower coverage is publishable evidence, not grounds to silently change the protocol. Institutional ethics determination remains required if human participants or identifiable data are introduced.
