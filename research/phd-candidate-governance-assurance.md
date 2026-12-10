@@ -59,3 +59,33 @@ does not require participants or ethics approval.
 - Define adjudication and inter-rater metrics before any recruitment.
 - Compare the three review modes using blinded cases.
 - Establish whether evidence-led assurance produces a measurable benefit.
+
+
+## 2026-12-10 — GA-01 blinded synthetic assurance effectiveness pilot
+
+Targeted contemporary source-record review (not systematic or reproduced):
+
+| Source | Established approach and implication |
+|---|---|
+| Stettinger et al., IEEE Access 2024, https://doi.org/10.1109/ACCESS.2024.3364387 | High-risk AI trustworthiness assessment; control assessment is established. |
+| MITRE, 2024 technical report, https://www.mitre.org/news-insights/publication/repeatable-process-assuring-ai-enabled-systems-executive-summary | Lifecycle risk and assurance planning; not a peer-reviewed trial. |
+| Frontier AI developers need an internal audit function, Risk Analysis, first published 2024, https://doi.org/10.1111/risa.17665 | Organisational independence is a substantive assurance requirement. |
+| Risk-Based AI Assurance Framework, Information 2026, https://doi.org/10.3390/info17030263 | Quantitative evidence adequacy and risk gating already proposed and demonstrated on scenarios. |
+| Audit-as-code: a policy-as-code framework for continuous AI assurance, 2026 journal article, https://pmc.ncbi.nlm.nih.gov/articles/PMC12979488/ | Executable controls, evidence bundles and deterministic deployment gates are direct competing methods. |
+| Artificial Intelligence (AI) assurance: challenges, gaps, and the path forward, 2026 journal review, https://doi.org/10.1007/s10462-026-11719-y | Testable claims, lifecycle validity and evidence obligations are established research priorities. |
+
+Candidate gap (unconfirmed): quantify the incremental effect of independent evidence checks on detection of deliberately seeded critical defects, relative to equally informative document and structured reviews. Neither a control crosswalk, a readiness score nor policy-as-code is novel alone. Compare against the 2026 executable-control approach explicitly; do not claim superiority without implementation and matched evaluation.
+
+### Protocol (proposed, not executed)
+
+Retain the existing 60-case synthetic suite as development evidence; its reported 60/60 representation checks are not independent detection accuracy. Create a separate 72-case fixture set: 12 governance families (inventory, ownership, risk, impact, data lineage, model version, validation, supplier, monitoring, incident, audit, corrective action) crossed with six conditions (supported, missing, stale, contradictory, misleading provenance, failed independent check). Six entire families are development and six held out. Each fixture has a frozen synthetic policy, evidence IDs, timestamps, criticality and expected finding/decision. Include benign discrepancies and noncritical gaps to test over-escalation. Independent author seals answer key and severity before tuning; exclude answer labels from inputs. Randomise case IDs and order. No real company records.
+
+Three paired arms: document-only review, structured evidence review, structured evidence plus executable independent verification (audit-as-code comparator). Same underlying facts, policy, model/version if used, time and tool budget; verification arm receives no privileged answer key. Provide equivalent raw receipts to all arms, with executable checking as the intervention. Freeze deterministic rules and report any stochastic repetitions separately. 216 planned evaluations, 108 held out. An optional fourth arm with explicit uncertainty and provenance gates may follow only after preregistration, to distinguish those gates from generic executable checking.
+
+Primary outcomes: critical-gap recall = detected critical oracle findings / all critical oracle findings; false assurance = unsupported cases declared adequate / all unsupported cases. Report finding precision, supported-case recall, abstention, trace completeness, remediation validity (fixed rubric: correct control, evidence request, owner role and verification step), runtime and resource use. Separate case-level and finding-level denominators; report paired family-level differences and descriptive uncertainty, not independent-case significance. Missing denominator means not evaluable. Proposed gates for verification arm: zero false assurance on critical unsupported cases, at least 90% critical-gap recall, at least 80% supported-case recall, 100% required trace fields. Compare against structured-only arm and retain null or adverse differences; zero observed errors does not establish zero population risk.
+
+For later human review, obtain institutional ethics determination before recruitment; independent reviewers blinded to oracle and study hypothesis where feasible, counterbalanced assignment without repeat exposure to the same case, no employment evaluation, consent and de-identification. Measure agreement before consensus using Cohen's kappa for two raters (report raw agreement and prevalence too); adjudicate disagreements with a third reviewer and preserve original labels. Determine sample size from pilot variability and reviewer/case clustering, not the software fixture count. Human effectiveness cannot be inferred from software results.
+
+### Bounded handoff
+
+After existing AiOS/AUT reliability acceptance and explicit workspace binding, audit current governance renderer, validator and adjudication evaluator; reuse them, do not duplicate. Freeze synthetic fixtures, oracle hashes, policy version and arm definitions; run existing regressions then three arms, one attempt, 30-minute total cap, no paid calls or live changes. Stop on missing dependency or timeout and preserve partial receipts. Save per-case findings, decision, evidence IDs, runtime, versions, fixture hashes and independent scoring report. No certification, statutory conformity or human-effectiveness claim. Thresholds, family split and optional fourth arm are provisional design decisions for supervisor review. No experiments or human recruitment in this pass.
