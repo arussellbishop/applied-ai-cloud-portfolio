@@ -119,3 +119,31 @@ separate official-archive objective. Legal overclaiming is prevented by
 professional-review states and source-linked reasoning. Synthetic-case bias is
 handled through independently authored scenarios. Provider-scope uncertainty
 is represented explicitly rather than silently assumed.
+
+
+## 2026-12-10 — CL-01 proposed clause-level assurance pilot
+
+Source check: official indexed text of [SI 2022/933 regulation 6](https://www.legislation.gov.uk/uksi/2022/933/regulation/6?timeline=false), corroborated by the [official explanatory memorandum](https://www.legislation.gov.uk/uksi/2022/933/pdfs/uksiem_20220933_en.pdf). Direct page retrieval failed; indexed statutory text was available. This is a source check, not legal validation or a complete amendment audit.
+
+| Clause | Proposed evidence target (research interpretation) |
+|---|---|
+| 6(1) | Access monitoring and anomaly-risk analysis; network-provider scope |
+| 6(2)(a) | Operational monitoring, compromise detection and automation feasibility |
+| 6(2)(b) | Investigation records for anomalies |
+| 6(3)(a–b) | Access identity records and permission-exceedance records |
+| 6(3)(c–d) | Manual-change alert records and timely activity analysis |
+| 6(3)(e) | Secure retention evidence, minimum 13 months for specified data |
+| 6(3)(f) | Evidence of protection against monitoring interference |
+| 6(4) | Equipment inventory; explicit out-of-scope extension for this pilot |
+
+Regulation 6(4) must not disappear from a full Regulation 6 assessment. CL-01 covers only paragraphs (1)–(3); no whole-regulation verdict. Provider status, public-network/service scope, security-critical functions, proportionality and applicable exemptions require separate evidence and professional interpretation. An absence of detected attacks is not evidence that monitoring duties are satisfied.
+
+**Competing methods and novelty challenge.** [LegalRuleML Core 1.0, Palmirani et al. (eds.), OASIS, 2021](https://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/os/legalruleml-core-spec-v1.0-os.html) is an established normative representation standard, not a novel contribution of this project. Compare Boolean Python, OPA with explicit unknown handling, three-valued formal reasoning, and the same formal reasoning with provenance/freshness/independence gates. The final pair isolates the incremental value of evidence gating. Existing Python/OPA/Z3 and seven-case reports are historical reported execution, not independently reproduced here. Novelty remains conditional on broader assurance-case and computational-law literature comparison.
+
+**Design (proposed).** Eight independent synthetic scenario families, each with six variants (clean, missing, stale, contradictory, untrusted provenance, unknown applicability), yielding 48 paired cases across four methods. Include all in-scope clause targets, both supported and unsupported clean cases, and separate synthetic network/service roles. Freeze a manifest, rule version, evidence hashes, synthetic clock, freshness policy and independent expected outcomes before running. Hold out four entire families; use remaining four for debugging only. An independent author must seal the answer key before implementation changes; no reuse of the seven historical scenarios as held-out cases.
+
+For each obligation let applicability A and evidence predicate E take values T/F/U. Use strong Kleene conjunction for required facts; conflicting or invalid evidence is flagged separately and cannot be promoted to T. If A is U, return applicability undetermined; if A is F, return out of scope; if A is T, report supported only when all required predicates and provenance gates pass, otherwise report gap or insufficient evidence with escalation. The classifier posterior P(attack|observations) is a separate technical field, never P(statutory breach). Record clause ID, evidence IDs, source version, rule version and reason for every output.
+
+Primary metric: false support = count of unsupported/unknown oracle cases labelled supported divided by all unsupported/unknown oracle cases. Also report supported-case recall, abstention rate, trace completeness, per-family paired differences and runtime. Report raw denominators and family-level results; the small pilot is descriptive, not powered confirmatory evidence. Proposed safety gates: zero false support on held-out cases, 100% clause/evidence trace completeness, no support on unknown applicability or untrusted required evidence, and at least 80% recall on oracle-supported held-out cases (if denominator zero, gate not evaluable). Report failures without retuning on held-out data.
+
+**Bounded local handoff (not authorised for execution here).** First confirm existing reliability acceptance and explicit workspace binding. Audit current Python/OPA/Z3 interfaces and reuse them; no new framework. Use synthetic JSON only, no live traffic, personal data, paid calls or downloads. Freeze fixture and answer-key hashes; run existing regression tests then four arms in an isolated workspace with a 30-minute wall-clock cap, one attempt, no automatic retries. Save manifest, versions, stdout/stderr, per-case decisions, metrics and hashes; independent reviewer checks oracle and receipts. Stop on missing dependency, failed regression or timeout and preserve evidence. Do not modify frozen historical results. Official fields-preserved 5G-NIDD, temporal HMM/CBN validation, legal review and broader literature remain dependencies; this pilot does not require the dataset. No experiment executed in this pass.
