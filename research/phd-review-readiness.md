@@ -4,7 +4,7 @@ Updated 2026-12-10. Based on the six proposal pages, research index and nine-pro
 
 | Candidate | Evidence currently reported | Next review deliverable | External or execution dependency |
 |---|---|---|---|
-| [Autonomous verification](phd-candidate-autonomous-verification.md) | Imported failover records; synthetic pilots | AV-01 protocol drafted; expand recent literature and independently author cases | Isolated outcome runner and sealed held-out cases |
+| [Autonomous verification](phd-candidate-autonomous-verification.md) | Imported failover records; synthetic pilots | AV-01 protocol and 2026 novelty challenge drafted; oracle mutation gates specified; independent authorship pending | Isolated outcome runner and sealed held-out cases |
 | [Cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Proposal and four source-record checks; CD-01 not executed | Extend recent literature; independently author and seal transfer fixtures | AiOS/AUT reliability acceptance; independent oracle and budget approval |
 | [5G computational law](phd-candidate-5g-computational-law.md) | Preliminary derivative ML; bounded executed rule checks reported | CL-01 clause map and four-arm protocol drafted; independent fixtures and broader literature pending | Official archive for temporal claims; legal review |
 | [FourC voice AI](phd-candidate-fourc-resilient-voice-ai.md) | Prototype and historical engineering evidence | FC-01 contemporary literature and factorial protocol drafted; sealed fixtures pending | AUT dependency/audio acceptance |
@@ -30,3 +30,5 @@ Evidence labels: proposed (not executed), imported (not independently reproduced
 - 2026-12-10: GA-01 contemporary six-source review and three-arm blinded synthetic protocol added (commit a2aafb61d0c37ca5db18b1127f81f3f0a9a65849), verified by readback. Existing 60-case suite remains development evidence; no new execution or human validation. Next rotation: financial model risk. Watch/email outputs not inspected; no local execution.
 
 - 2026-12-10: FM-01 proposed locked post-MSc sensitivity protocol and six contemporary source records added (commit 01ad094aee181083562b932c1049d6ce54f8e8c2), verified by readback. All six initial protocols now drafted; none certified fully review-ready. Next rotation: autonomous verification contemporary literature and independent fixture specification, then cross-domain discovery. No new experiments, local execution or independent outcome validation. Watch/email outputs not inspected.
+
+- 2026-12-10: AV-01 contemporary novelty challenge and independent oracle specification added (573c8794724ad92cdb049cc32cf314c904a57721); readback verified. Two 2026 preprint records checked; no new experiments or independent fixture validation. Next rotation: cross-domain discovery. Watch/email outputs not inspected; no local execution.
