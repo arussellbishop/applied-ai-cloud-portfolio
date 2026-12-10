@@ -57,3 +57,43 @@ licensing.
 - Compare stability and sensitivity against competing models.
 - Establish whether the result is sufficiently distinct and original beyond the
   submitted MSc research.
+
+
+## 2026-12-10 — FM-01: locked post-MSc model-risk sensitivity protocol (proposed)
+
+### Contemporary competing research (source records checked 2026-12-10)
+
+- Guo and Ma (2024), gold futures volatility, MS-MIDAS and jump variants, rolling forecasts: https://doi.org/10.16381/j.cnki.issn1003-207x.2021.0213 (journal).
+- Shu, Yu and Mulvey (2024), statistical jump models versus HMM and passive exposure under costs and delays: https://doi.org/10.1057/s41260-024-00376-x (journal citation in author manuscript; publisher full text not checked).
+- Ding, Kambouroudis and McMillan (2025), AR/HAR volatility forecasts versus smooth and Markov transitions: https://doi.org/10.1016/j.iref.2025.104171 (journal, university repository).
+- Data Driven Investment Strategies Using Bayesian Inference in Regime-Switching Models (2025), Gaussian HMM, smoothing and false-switch/cost tradeoffs: https://doi.org/10.1002/asmb.70058 (journal).
+- Grube Martín-Lunas, Lazcano and Sandubete (2026), weekly walk-forward HMM and CVaR allocation with turnover constraints: https://doi.org/10.3390/economies14070268 (journal).
+- Financial Resilience Under a Major Gold-Price Regime Shift (2026), chronological gold futures benchmark comparison and negative incremental return-prediction findings: https://www.mdpi.com/2227-7390/14/20/3708 (journal).
+
+These records establish that walk-forward regime estimation, cost sensitivity and benchmark comparisons are already studied. FM-01 tests a narrower candidate contribution: whether a prespecified perturbation audit detects unstable risk forecasts and decision outputs across plausible specifications, including negative results, with independent leakage and reproducibility checks. Originality is unresolved; this is not a systematic review or a reproduction of the cited papers.
+
+### Data and locked evaluation
+
+Keep the 857-observation MSc archive read-only; its reported replay is historical evidence, not new independent validation. Acquire lawful weekly gold and silver price histories with source, licence, retrieval date, currency, instrument, timezone, missing dates and SHA-256 manifest. Freeze a chronological cutoff strictly after the last MSc observation for the genuinely new test segment; historical overlap may train models but must not count as fresh test evidence. Require at least 104 fresh weekly observations for the primary inferential analysis; if unavailable, report a feasibility pilot only, without changing frequency or claiming independence. Freeze all choices before opening test outcomes. No redistribution without permission. Use no live trading or personal data; seek institutional ethics determination rather than assuming exemption.
+
+At each origin t fit on observations available by t, with training-only transformations, causal trailing features and a minimum 260-week training window. Predict next-week log return and variance; execute hypothetical exposure only after the signal is available, with one-week lag as a stress condition. Never use smoothed state probabilities or full-series Viterbi labels as real-time signals. Record failed fits and do not select seeds by test performance.
+
+### Models and mathematics
+
+Let r_t = log(P_t/P_(t-1)), A_ij = P(S_t=j | S_(t-1)=i), and b_j(x_t) be the Gaussian emission density. Filter alpha_t(j) proportional to b_j(x_t) sum_i alpha_(t-1)(i) A_ij; normalise at every step. Predict state weights w = alpha_t A. For return emissions with means mu_j and variances v_j, predictive mean m = sum_j w_j mu_j and variance V = sum_j w_j (v_j + mu_j^2) - m^2. Use a positive variance floor fixed in training. Compare against zero-return/rolling variance, EWMA variance (lambda 0.94), and a causal rolling-volatility threshold regime baseline; add a statistical jump model and GARCH only after dependency and method validation, with identical data and forecast origins. Baselines must not receive less information than the HMM.
+
+Primary loss QLIKE = log(V) + r_(t+1)^2/V (variance forecast for zero-mean return second moment; if using nonzero means use forecast second moment V+m^2 consistently). Secondary metrics: predictive negative log density, interval coverage and width, state switching frequency, turnover, maximum drawdown and hypothetical net return after costs. Real market latent states have no ground-truth labels; do not report state classification accuracy. For same-K comparisons align labels using training-only emission summaries; report adjusted Rand index on common test dates as a label-invariant stability diagnostic. For different K report forecast disagreement and switch frequency rather than forced label equivalence.
+
+### Bounded sensitivity grid and inference
+
+Reference: K=2, expanding window, return-only emissions, seed 11, refit every four weeks. One-factor perturbations: K=3/4; rolling 260/520 weeks where available; return plus causal 13-week volatility; seeds 23/47; weekly refit. This is nine configurations including reference, per asset; unavailable configurations are logged, not silently replaced. Evaluate cost scenarios 0/10/25 basis points per unit turnover and execution lag 0/1 additional weeks without refitting. Hypothetical exposure rule fixed before test: long or cash according to whether predicted mean is positive, no leverage; apply same rule to eligible mean forecasts, with passive exposure as decision benchmark. Report net return as diagnostic, not advice.
+
+Primary comparison is paired weekly QLIKE difference between reference HMM and EWMA, separately by asset; use moving-block bootstrap (block length 8 weeks, 2000 resamples, seed 101), report intervals and Holm-adjusted tests across two assets. Sensitivity comparisons are descriptive, with block lengths 4 and 13 as robustness checks. Report median and worst perturbation loss relative to reference, forecast disagreement and failures; do not select the best test configuration. A synthetic two-state series with known transitions is a separate implementation check, not market evidence.
+
+### Acceptance and local handoff
+
+Provisional engineering gates: zero future-data accesses (prefix invariance test), zero writes to frozen MSc archive (hash before/after), complete manifest and forecast-origin ledger, independent recomputation of losses and costs within 1e-8 absolute tolerance, and explicit convergence/failure accounting. Scientific gate: report uncertainty and negative findings; no superiority claim unless prespecified paired comparisons support it. Flag instability when any feasible perturbation increases mean QLIKE by more than 10% of reference mean absolute per-origin QLIKE (descriptive threshold, not a validated standard). Report inadequate sample size and correlated assets as limitations.
+
+After existing AiOS/AUT reliability acceptance and separate authorisation, inspect the existing isolated runner and SHAP schema mapping; never modify the MSc archive. First run only synthetic prefix-invariance, schema and scoring checks, with one CPU worker, 30-minute wall limit, no network, no new paid dependencies. Stop on failure; retain logs, configuration, input/output hashes and independent score-check output. Only after lawful fresh data and a locked manifest are available, schedule bounded per-asset batches using the same runner. SHAP remains a surrogate explanation of state assignments; validate feature order and schema independently before any interpretation. No experiments were executed in this pass.
+
+Indicative work programme: months 1–6 literature/data and preregistration; 7–15 implementation and replication; 16–24 sensitivity and external validation; 25–36 synthesis and thesis. Supervisor expertise: econometrics, time-series ML and model risk. All dates, thresholds and design choices are proposals for review.
