@@ -8,7 +8,7 @@ Updated 2026-12-10. Based on the six proposal pages, research index and nine-pro
 | [Cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Proposal and four source-record checks; CD-01 not executed | Extend recent literature; independently author and seal transfer fixtures | AiOS/AUT reliability acceptance; independent oracle and budget approval |
 | [5G computational law](phd-candidate-5g-computational-law.md) | Preliminary derivative ML; bounded executed rule checks reported | CL-01 clause map and four-arm protocol drafted; independent fixtures and broader literature pending | Official archive for temporal claims; legal review |
 | [FourC voice AI](phd-candidate-fourc-resilient-voice-ai.md) | Prototype and historical engineering evidence | FC-01 contemporary literature and factorial protocol drafted; sealed fixtures pending | AUT dependency/audio acceptance |
-| [Governance assurance](phd-candidate-governance-assurance.md) | Synthetic 60-case evaluation reported | Blinded answer-key and review effectiveness protocol | Independent adjudication; ethics if participants |
+| [Governance assurance](phd-candidate-governance-assurance.md) | Synthetic 60-case evaluation reported | GA-01 blinded 72-case protocol drafted; independent fixtures and scoring pending | Independent adjudication; ethics if participants |
 | [Financial model risk](phd-candidate-financial-model-risk.md) | Completed MSc and reported clean replay | Distinct post-MSc sensitivity protocol and literature | Lawful fresh data; SHAP schema reconciliation |
 
 ## Review gates
@@ -26,3 +26,5 @@ Evidence labels: proposed (not executed), imported (not independently reproduced
 - 2026-12-10: CL-01 proposed clause map and 48-case four-arm protocol added (commit 7c36653545b97b34a0562bd1eb58aa33f1306323). Official indexed Regulation 6 text and OASIS source checked; direct statutory retrieval and full amendment audit remain outstanding. Paragraph 6(4) explicitly excluded from pilot, not from full legal scope. No new experiments or independent outcome verification. Next rotation: FourC, then governance and finance. Watch/email outputs not inspected; no duplicate monitoring or local execution.
 
 - 2026-12-10: FC-01 six contemporary source records checked and factorial 96-case protocol added (commit abb42c13d8337821db4acc2a1df6dbad83a42795). No experiments executed. Next rotation: governance assurance, then financial model risk. Watch/email outputs not inspected; no local execution.
+
+- 2026-12-10: GA-01 contemporary six-source review and three-arm blinded synthetic protocol added (commit a2aafb61d0c37ca5db18b1127f81f3f0a9a65849), verified by readback. Existing 60-case suite remains development evidence; no new execution or human validation. Next rotation: financial model risk. Watch/email outputs not inspected; no local execution.
