@@ -31,24 +31,18 @@ descriptions use sanitised summaries only.
 
 ## Supervisors
 
-The first three programmes remain doctoral working options. Hybrid Legal AI is
-also an active proposed doctoral research direction, pending official
-fields-preserved 5G-NIDD acquisition and integrity verification. No programme
-currently claims doctoral originality.
+All six programmes are active doctoral working options, with no principal direction selected. No programme currently claims doctoral originality or completed independent validation.
 
-### Supervisor review route
+### Supervisor review route (reconciled 2026-12-11)
 
-1. Autonomous AI verification — principal methodological candidate; synthetic
-   pilots and verification tooling exist, but independent execution outcomes
-   remain required.
-2. Hybrid Legal AI and 5G assurance — working interdisciplinary demonstrator;
-   preliminary derivative-data results and five bounded regulatory scenarios
-   are available, but official dataset equivalence and provider/legal
-   validation remain open.
-3. AI governance assurance — synthetic evidence-led demonstrator; human
-   adjudication and ethics approval remain outstanding.
-4. Financial HMM model risk — awarded MSc evidence and clean replay preserved;
-   post-MSc replication is isolated from the submission.
+1. Autonomous AI verification — independent task outcomes and sealed oracle fixtures.
+2. Cross-domain discovery — independently authored transfer cases and semantic applicability controls.
+3. Hybrid Legal AI and 5G assurance — official archive admission for temporal claims, clause/version review and provider context.
+4. FourC resilient voice AI — independent recovery oracle and current dependency/audio acceptance.
+5. AI governance assurance — independent synthetic adjudication; ethics determination before participant research.
+6. Financial HMM model risk — preserve awarded MSc evidence; lawful fresh data and independent post-MSc scoring.
+
+The [readiness tracker](phd-review-readiness.md) is authoritative for the expanded review gates. Proposal review can precede experimental validation; neither implies doctoral acceptance. All six second-stage protocols are drafted, not independently validated. Historical evidence retains its original status.
 
 ### Strong AUT technical evidence
 
