@@ -2,6 +2,14 @@
 
 Status: proposed shared development work package; not implemented or validated. Supports all six existing doctoral candidates, with 5G computational law as a flagship application, not a seventh candidate.
 
+## Proposed doctoral research extension
+
+**Autonomous Regulatory Assurance of Critical Telecommunications Infrastructure Using Hybrid AI, Formal Verification and Continuous Cybersecurity Intelligence**
+
+Development and experimental evaluation of an autonomous, uncertainty-aware governance, risk, regulatory compliance and technical assurance framework integrating 5G/Open RAN laboratories, cybersecurity intelligence, ISO standards, computational law, hybrid AI and independent formal verification. The framework will reuse existing AiOS/AUT capabilities and support academic research, commercial products and professional auditing services.
+
+This extends the existing 5G computational-law candidate, subject to supervisor review and experimental validation; it is not a seventh candidate.
+
 ## Reuse existing resources
 
 - [ISO 42001 AIMS](../projects/iso42001-aims/README.md): reuse governance evidence model, inventory, audit and corrective-action patterns.
