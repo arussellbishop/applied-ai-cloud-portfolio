@@ -44,6 +44,16 @@ All six programmes are active doctoral working options, with no principal direct
 
 The [readiness tracker](phd-review-readiness.md) is authoritative for the expanded review gates. Proposal review can precede experimental validation; neither implies doctoral acceptance. All six second-stage protocols are drafted, not independently validated. Historical evidence retains its original status.
 
+## Proposed doctoral research extension
+
+**Autonomous Regulatory Assurance of Critical Telecommunications Infrastructure Using Hybrid AI, Formal Verification and Continuous Cybersecurity Intelligence**
+
+Development and experimental evaluation of an autonomous, uncertainty-aware governance, risk, regulatory compliance and technical assurance framework integrating 5G/Open RAN laboratories, cybersecurity intelligence, ISO standards, computational law, hybrid AI and independent formal verification. The framework will reuse existing AiOS/AUT capabilities and support academic research, commercial products and professional auditing services.
+
+This extends the existing 5G computational-law candidate, subject to supervisor review and experimental validation; it is not a seventh candidate.
+
+[Integrated GRC and Assurance development roadmap](integrated-grc-assurance-roadmap.md).
+
 ### Strong AUT technical evidence
 
 - [Secure PBX and telecommunications systems](pbx-secure-communications.md)
