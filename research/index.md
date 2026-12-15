@@ -103,7 +103,7 @@ See the [full nine-project evidence overview](priority-projects.md).
 | Autonomous AI verification | Verification interface, synthetic pilots, leakage checks and abstention analysis | Independent task outcomes pending |
 | AI governance assurance | Synthetic AIMS evidence chain, 60-case suite and adjudication tooling | Ethics and human adjudication pending |
 | Financial HMM model risk | Awarded MSc HMM, clean replay, negative findings and isolated post-MSc runner | Fresh lawful data required for new replication |
-| PhD supervisor portfolio | Four research dossiers and evidence-linked decision questions | Supervisor selects direction; no originality claim made |
+| PhD supervisor portfolio | Six active candidate proposals and evidence-linked decision questions | Supervisor selects direction; no originality claim made |
 
 ## Current programme status
 
@@ -131,3 +131,7 @@ preliminary research and demonstration. It matches the published row-count and
 class profile, but byte-equivalence to the official fields-preserved archive is
 not established. Temporal, session-independent, provider-level and legal
 compliance claims are therefore outside scope.
+
+## 2026-12-15 — Shared artifact review boundary
+
+The six linked proposals are the current review set; historical dossier counts do not define the active programme. Use the [2026 ACM CCS artifact evaluation criteria](https://www.sigsac.org/ccs/CCS2026/call-for/call-for-artifacts.html) as an external methodological reference (conference guidance, not a peer-reviewed study). For each candidate, distinguish documentation and runnable artifacts from independent reproduction of a specified result. A Git commit readback establishes document integrity only. No ACM badge or independent experimental result is claimed.
