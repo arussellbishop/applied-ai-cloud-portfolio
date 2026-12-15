@@ -112,7 +112,7 @@ sensitivity/stability contribution.
 
 ## 9. PhD supervisor portfolio
 
-**Built:** Four research dossiers, three-project selection, evidence matrix,
+**Built:** Six active candidate proposals (historical four-dossier pack retained), evidence matrix,
 threats-to-validity register and supervisor decision questions.
 
 **Evidence:** Local supervisor review pack and reproducible evidence index.
@@ -125,6 +125,10 @@ challenge, feasibility decision and future ethics/data route.
 ## Overall boundary
 
 The nine projects are presented as a coherent professional and research
-portfolio. “Ready for supervisor scrutiny” does not mean that two projects have
+portfolio. “Ready for supervisor scrutiny” does not mean that any projects have
 already been accepted as doctoral research. The evidence is sufficient for an
 informed supervisor decision, with all major limitations visible.
+
+## 2026-12-15 — Evidence reconciliation
+
+The historical local supervisor pack is not asserted to contain six independently validated dossiers. The six current proposal pages and readiness tracker are the authoritative review route. Cross-domain discovery is a separate candidate within the supervisor portfolio, not a tenth engineering work stream. Existing numerical evidence and operational boundaries above remain unchanged.
