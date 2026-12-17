@@ -2,6 +2,21 @@
 
 A flow classifier flags an anomaly. The reviewer still needs to know which function was involved, whether the provider falls within scope and what happened after the alert. For 6(2)(b), an investigation record and its disposition help answer that last question. A probability alone cannot.
 
+## Legal framework and scope checks
+
+[Trace the legal reasoning](legal-framework.md) · [16 regulations and Schedule](regulations.csv) · [Regulation 6 to Code v1.1](crosswalk.csv) · [Example review records](review-record.csv)
+
+Run from the repository root with Python 3.10 or later.
+
+```sh
+cd research/assurance-resources
+python3 check.py
+python3 legal_review.py
+python3 -m unittest -v test_legal_review
+```
+
+The original worksheet checks field presence. The second script adds event-date, provider, micro-entity and Code tier checks. It accepts synthetic scope and quality labels as inputs. It cannot verify the underlying facts. The two outputs keep evidence readiness separate from Code context. Dates outside the research snapshot require a new legal review.
+
 ## Materials for review • 16 December 2026
 
 1. Open the [source register](sources.csv) for legislation, guidance, standards metadata and research references. Record the version in force on the event date before using a rule.

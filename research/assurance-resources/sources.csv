@@ -8,3 +8,19 @@ AI,standard,ISO/IEC 42001:2023,https://www.iso.org/standard/42001,AI oversight a
 DATA,dataset,5G-NIDD Fairdata,https://etsin.fairdata.fi/dataset/9d13ef28-2ca7-44b0-9950-225359afac65/data,Official archive candidate,metadata only
 PAPER,paper,Siriwardhana et al. 2025,https://doi.org/10.1109/IEEEDATA.2025.3592888,Check collection design against archive,citation only
 PROV,specification,W3C PROV-DM 2013,https://www.w3.org/TR/prov-dm/,Represent sources transformations and reviewers,public
+CA105A,law,Communications Act 2003 s 105A,https://www.legislation.gov.uk/ukpga/2003/21/section/105A,Prevention and risk management,public
+CA105B,law,Communications Act 2003 s 105B,https://www.legislation.gov.uk/ukpga/2003/21/section/105B,Power to specify preventive measures,public
+CA105C,law,Communications Act 2003 s 105C,https://www.legislation.gov.uk/ukpga/2003/21/section/105C,Response to compromise,public
+CA105D,law,Communications Act 2003 s 105D,https://www.legislation.gov.uk/ukpga/2003/21/section/105D,Specified response measures,public
+CA105E,law,Communications Act 2003 s 105E,https://www.legislation.gov.uk/ukpga/2003/21/section/105E,Code authority,public
+CA105F,law,Communications Act 2003 s 105F,https://www.legislation.gov.uk/ukpga/2003/21/section/105F,Issue and revision,public
+CA105G,law,Communications Act 2003 s 105G,https://www.legislation.gov.uk/ukpga/2003/21/section/105G,Withdrawal,public
+CA105H,law,Communications Act 2003 s 105H,https://www.legislation.gov.uk/ukpga/2003/21/section/105H,Legal effect of Code,public
+CA105I,law,Communications Act 2003 s 105I,https://www.legislation.gov.uk/ukpga/2003/21/section/105I,Explanation of departures,public
+CA105K,law,Communications Act 2003 s 105K,https://www.legislation.gov.uk/ukpga/2003/21/section/105K,Informing Ofcom,public
+CA105M,law,Communications Act 2003 s 105M,https://www.legislation.gov.uk/ukpga/2003/21/section/105M,Ofcom oversight,public
+TSA1,amendment,Telecommunications (Security) Act 2021 s 1,https://www.legislation.gov.uk/ukpga/2021/31/section/1,Trace 105A and 105B,public
+TSA2,amendment,Telecommunications (Security) Act 2021 s 2,https://www.legislation.gov.uk/ukpga/2021/31/section/2,Trace 105C and 105D,public
+SI,law,SI 2022/933 as made,https://www.legislation.gov.uk/uksi/2022/933/pdfs/uksi_20220933_en.pdf,Compare original instrument with revised provisions,public
+CODE11,guidance,Issued 2026-07-14 v1.1,https://www.gov.uk/government/publications/revised-telecommunications-security-code-of-practice-2026-version-11/telecommunications-security-code-of-practice-2026-version-11,See introductory paragraphs 0.19 to 0.23 and M16 table,public
+OFCOM,regulator,Ofcom procedural guidance,https://www.ofcom.org.uk/internet-based-services/network-security/guidance-for-operators?language=en,Separate notification assessment,public

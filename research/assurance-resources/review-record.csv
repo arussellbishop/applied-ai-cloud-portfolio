@@ -1,0 +1,3 @@
+record_id,event_date,source_ids,clause,code_measures,provider,scope_basis,micro_status,tier,evidence_ids,decision,reason,reviewer,review_status,supersedes
+SYN-03,2026-08-01,R6|CODE11,6(2)(b),M16.21|M16.22,service,synthetic assumption,no,2,03,REQUEST_EVIDENCE,Only alert supplied,unassigned,pending,
+SYN-04,2026-08-01,R6|CODE11,6(2)(b),M16.21|M16.22,service,synthetic assumption,no,2,04,HUMAN_REVIEW,Investigation and disposition supplied,unassigned,pending,

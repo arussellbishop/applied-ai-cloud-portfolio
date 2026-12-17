@@ -1,0 +1,18 @@
+provision,official_text,topic,example_for_reviewer,coverage
+1,https://www.legislation.gov.uk/uksi/2022/933/regulation/1,Commencement and extent,Event date and jurisdiction,partial gate
+2,https://www.legislation.gov.uk/uksi/2022/933/regulation/2,Interpretation,Provider and function classification,indexed
+3,https://www.legislation.gov.uk/uksi/2022/933/regulation/3,Architecture,Architecture review,indexed
+4,https://www.legislation.gov.uk/uksi/2022/933/regulation/4,Data and network functions,Data handling review,indexed
+5,https://www.legislation.gov.uk/uksi/2022/933/regulation/5,Monitoring tools,Tool location and access review,indexed
+6,https://www.legislation.gov.uk/uksi/2022/933/regulation/6,Monitoring and analysis,Ten evidence questions,worksheet
+7,https://www.legislation.gov.uk/uksi/2022/933/regulation/7,Supply chain,Supplier assurance record,indexed
+8,https://www.legislation.gov.uk/uksi/2022/933/regulation/8,Access and interference,Access review,indexed
+9,https://www.legislation.gov.uk/uksi/2022/933/regulation/9,Remediation and recovery,Recovery exercise,indexed
+10,https://www.legislation.gov.uk/uksi/2022/933/regulation/10,Governance,Accountability record,indexed
+11,https://www.legislation.gov.uk/uksi/2022/933/regulation/11,Reviews,Dated review decisions,indexed
+12,https://www.legislation.gov.uk/uksi/2022/933/regulation/12,Patches and updates,Update history,indexed
+13,https://www.legislation.gov.uk/uksi/2022/933/regulation/13,Competency,Role and training record,indexed
+14,https://www.legislation.gov.uk/uksi/2022/933/regulation/14,Testing,Test plan and findings,indexed
+15,https://www.legislation.gov.uk/uksi/2022/933/regulation/15,Assistance,Assistance decision log,indexed
+16,https://www.legislation.gov.uk/uksi/2022/933/regulation/16,Micro-entity exemption,Dated status review,partial gate
+Schedule,https://www.legislation.gov.uk/uksi/2022/933/schedule,Country list for 5(3) and 8(6),Check applicable version,indexed
