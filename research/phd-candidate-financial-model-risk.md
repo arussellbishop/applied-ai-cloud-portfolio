@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: financial HMM model-risk reliability
 
+[Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
+
 **Status:** potential empirical doctoral candidate; strongest completed MSc
 research foundation; supervisor selection required.
 

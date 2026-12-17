@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Doctoral research designs for supervision](research/doctoral-design.md) · [Recent literature and first comparisons](research/resources/review-method.md)
+
 [Research resource acquisition · 100 records](research/resources/README.md) · [Source and access register](research/resources/register.csv)
 
 [Research dashboard · current status and remaining work for all six projects](research/master-register.md)
