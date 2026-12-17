@@ -13,6 +13,52 @@
 
 Five items have historical use or local reports only. Two datasets require access. The other 75 entries still need acquisition or review, including licensed standards.
 
+## Acquisition status by category
+
+| Resource | Logged | Acquired within stated scope | Open |
+|---|---:|---:|---:|
+| ISO standards and amendments | 24 | 0 | 24 |
+| UK legislation | 10 | 0 | 10 |
+| Codes, regulatory material and judgments | 5 | 0 | 5 |
+| Technical specifications and frameworks | 8 | 0 | 8 |
+| Original dataset, literature and methods | 7 | 0 | 7 |
+| Benchmark and data requests | 14 | 11 | 3 |
+| Software | 12 | 0 | 12 |
+| Independent evidence and reviews | 12 | 0 | 12 |
+| Existing assets and data | 8 | 6 | 2 |
+| **Total** | **100** | **17** | **83** |
+
+Open includes partial copies and reports awaiting verification. Counts measure documented acquisitions. A working prototype can use a rule or tool while the source copy or installation record remains outstanding.
+
+### ISO full-text checklist
+
+All 14 originally requested standards are listed, alongside nine additional standards and one amendment. Edition labels come from the register. Check the applicable edition and amendments before mapping clauses. Record authorised access privately and publish only a permitted receipt. Track clause mapping and independent review separately.
+
+- [ ] [ISO/IEC 27001:2022](https://www.iso.org/standard/27001) — CL-01, GA-01, AV-01
+- [ ] [ISO/IEC 27002:2022](https://www.iso.org/standard/75652.html) — CL-01, GA-01, FC-01
+- [ ] [ISO/IEC 27011:2024 and ITU-T X.1051 (06/23)](https://www.itu.int/rec/T-REC-X.1051-202306-I) — CL-01, GA-01, FC-01 · check the ITU edition first
+- [ ] [ISO/IEC 27005:2022](https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/08/05/80585.html?browse=ics) — CL-01, GA-01
+- [ ] [ISO/IEC 42001:2023](https://www.iso.org/standard/42001) — GA-01, CL-01, AV-01
+- [ ] [ISO/IEC 42005:2025](https://www.iso.org/standard/42005) — GA-01, CL-01
+- [ ] [ISO/IEC 23894:2023](https://www.iso.org/standard/77304.html) — GA-01, FM-01, AV-01
+- [ ] [ISO/IEC 5338:2023](https://www.iso.org/standard/81118.html) — GA-01, AV-01, CD-01
+- [ ] [ISO/IEC 38507:2022](https://www.iso.org/standard/56641.html) — GA-01, AV-01
+- [ ] [ISO 22301:2019](https://www.iso.org/standard/75106.html) — AV-01, FC-01
+- [ ] [ISO 31000:2018](https://www.iso.org/standard/31000) — GA-01, FM-01
+- [ ] [ISO 19011:2026](https://www.iso.org/standard/19011) — GA-01, CL-01
+- [ ] [ISO 37301:2021](https://www.iso.org/standard/75080.html) — GA-01, CL-01
+- [ ] [ISO/IEC 27701:2025](https://www.iso.org/standard/27701) — CL-01, GA-01, FC-01
+- [ ] [ISO/IEC 42006:2025](https://www.iso.org/standard/42006) — GA-01
+- [ ] [ISO/IEC 5259-1:2024](https://www.iso.org/standard/81088.html) — FM-01, CD-01, CL-01
+- [ ] [ISO/IEC 22989:2022](https://www.iso.org/standard/74296.html) — AV-01, CD-01, GA-01
+- [ ] [ISO/IEC 23053:2022](https://www.iso.org/standard/74438.html) — CD-01, AV-01, FM-01
+- [ ] [ISO/IEC 25059:2023](https://www.iso.org/standard/80655.html) — GA-01, AV-01, FC-01
+- [ ] [ISO/IEC TR 24029-1:2021](https://www.iso.org/standard/77609.html) — CD-01, AV-01
+- [ ] [ISO/IEC 27017:2026](https://www.iso.org/standard/27017) — GA-01, FC-01
+- [ ] [ISO/IEC 27018:2025](https://www.iso.org/standard/27018) — GA-01, FC-01
+- [ ] [ISO/IEC 27035-1:2023](https://www.iso.org/standard/78973.html) — CL-01, FC-01
+- [ ] [ISO 22301:2019 Amendment 1:2024](https://www.iso.org/standard/88412.html) — AV-01, FC-01
+
 ## Dataset checklist · 17 December 2026
 
 [File receipts and SHA-256 digests](dataset-receipts.csv) cover the named extracts. Private Library packages are Network-research.zip, Voice-research.zip and Research-data.zip. Verify rights, copy to AIOS and independently rehash on AUT before experiments. Storage paths in the register are intended destinations. OECD remains open until full records are sourced.
