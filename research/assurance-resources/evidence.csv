@@ -1,0 +1,11 @@
+clause,scope,review_question,required_fields,comparison_sources,counterexample
+6(1),network,Does access monitoring identify anomalous activity proportionately?,access_log|analysis|scope_rationale,TEL|AI,A high flow score lacks access context
+6(2)(a),either,Can operational monitoring detect compromise and is automation used where possible?,operation_log|detection_review|automation_review,TEL|AI,A dashboard lacks detection evaluation
+6(2)(b),either,Was anomalous activity investigated?,alert|investigation|disposition,ISMS|AI,Alert closed without investigation
+6(3)(a),either,Does access history cover every event and identify people?,access_log|actor_link|coverage,CTRL|TEL,Shared account without attribution
+6(3)(b),either,Are accesses beyond permissions identified and recorded?,access_log|permission_snapshot|exception_record,CTRL|TEL,Current role substituted for past permission
+6(3)(c),either,Do all manual changes trigger immediate alerts?,change_log|alert|timing_review,TEL|CTRL,Daily summary hides delay
+6(3)(d),either,Is all relevant activity analysed promptly for anomalies?,activity_log|coverage|timing_review,TEL|AI,Partial stream with unexamined gaps
+6(3)(e),either,Are data needed for 6(1) and 6(3)(a)-(c) securely held for at least 13 months?,data_scope|security_review|retention_review,ISMS|CTRL,Retention policy without retrieval evidence
+6(3)(f),either,Are measures in place to prevent interference with monitoring and analysis?,protection_review|continuity_test,CTRL|TEL,Heartbeat alone leaves interference unexamined
+6(4),either,Is supplied equipment in use or intended for use recorded with all particulars?,type|location|software|hardware|identifier,ISMS|TEL,Serial number alone omits location

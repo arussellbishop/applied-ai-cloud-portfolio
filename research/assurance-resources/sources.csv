@@ -1,0 +1,10 @@
+id,category,edition,source,use,access
+R6,law,SI 2022/933 Regulation 6,https://www.legislation.gov.uk/uksi/2022/933/regulation/6,Check current wording and applicability,public
+CODE,guidance,Telecommunications Security Code 2026 v1.1,https://www.gov.uk/government/publications/revised-telecommunications-security-code-of-practice-2026-version-11,Review implementation context separately,public
+ISMS,standard,ISO/IEC 27001:2022,https://www.iso.org/standard/27001,Scope and risk ownership,catalogue only
+CTRL,standard,ISO/IEC 27002:2022,https://www.iso.org/standard/75652.html,Control design and evidence,catalogue only
+TEL,standard,ISO/IEC 27011:2024,https://www.iso.org/standard/80584.html,Telecom control context,catalogue only
+AI,standard,ISO/IEC 42001:2023,https://www.iso.org/standard/42001,AI oversight and review,catalogue only
+DATA,dataset,5G-NIDD Fairdata,https://etsin.fairdata.fi/dataset/9d13ef28-2ca7-44b0-9950-225359afac65/data,Official archive candidate,metadata only
+PAPER,paper,Siriwardhana et al. 2025,https://doi.org/10.1109/IEEEDATA.2025.3592888,Check collection design against archive,citation only
+PROV,specification,W3C PROV-DM 2013,https://www.w3.org/TR/prov-dm/,Represent sources transformations and reviewers,public

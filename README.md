@@ -5,6 +5,10 @@ engineering evidence presented through one recruiter- and supervisor-facing
 portfolio. Each project is labelled as implemented engineering, executed test,
 synthetic pilot, preliminary real-data evaluation or proposed research.
 
+**5G security and computational law** · [Explore the research materials](research/assurance-resources/README.md) · [Regulation 6 evidence matrix](research/assurance-resources/evidence.csv) · [Replication protocol](research/assurance-resources/protocol.md)
+
+The worksheet connects ten regulatory questions to evidence a reviewer could request. Twelve synthetic examples show when to request more information or refer a case for human review.
+
 ## Professional profile
 
 Adrian Peter Russell-Bishop is an interdisciplinary AI and systems-engineering

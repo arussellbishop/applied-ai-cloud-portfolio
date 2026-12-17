@@ -1,0 +1,13 @@
+id,clause,provider,scope_confirmed,quality,present,expected
+01,6(1),service,yes,verified,access_log|analysis|scope_rationale,CHECK_SCOPE
+02,6(2)(a),network,yes,verified,operation_log|detection_review,REQUEST_EVIDENCE
+03,6(2)(b),service,yes,verified,alert,REQUEST_EVIDENCE
+04,6(2)(b),service,yes,verified,alert|investigation|disposition,HUMAN_REVIEW
+05,6(3)(a),network,yes,verified,access_log|coverage,REQUEST_EVIDENCE
+06,6(3)(b),network,yes,stale,access_log|permission_snapshot|exception_record,REFRESH
+07,6(3)(c),network,yes,conflict,change_log|alert|timing_review,ESCALATE
+08,6(3)(d),network,no,verified,activity_log|coverage|timing_review,CHECK_SCOPE
+09,6(3)(e),network,yes,verified,data_scope|security_review,REQUEST_EVIDENCE
+10,6(3)(f),service,yes,untrusted,protection_review|continuity_test,ABSTAIN
+11,6(4),network,yes,verified,type|location|software|hardware|identifier,HUMAN_REVIEW
+12,6(4),network,yes,verified,type|software|hardware|identifier,REQUEST_EVIDENCE
