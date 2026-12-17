@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+**Next project after AIOS/AUT persistence acceptance** · [Verifiable autonomous discovery on resource-constrained systems](next-project.md) · Future proposal, pending activation.
+
 [Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
 
 [Research dashboard · current status and remaining work for all six projects](master-register.md)
