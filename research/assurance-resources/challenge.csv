@@ -1,0 +1,5 @@
+id,clause,provider,scope_confirmed,quality,present
+13,6(2)(b),service,yes,stale,alert|investigation|disposition
+14,6(2)(b),service,yes,conflict,alert|investigation|disposition
+15,6(2)(b),service,yes,untrusted,alert|investigation|disposition
+16,6(2)(b),service,no,verified,alert|investigation|disposition

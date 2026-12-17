@@ -1,5 +1,20 @@
 # When can a 5G alert support a regulatory assessment?
 
+[Draft paper and results](study.md) · [PhD proposal](proposal.md) · [Work completed and remaining](progress.md) · [Review prompts for the whole instrument](review-prompts.csv)
+
+## Reproduce the experiment
+
+From the repository root, run `sh research/assurance-resources/run.sh` with Python 3.10+ and a POSIX shell. Add `--formal` for the Z3 comparison on Linux with libz3 installed. No data download is needed. Use a clean checkout with LF line endings for byte-level verification.
+
+Try changing just the evidence or the event context. These examples all use invented inputs.
+
+```sh
+python3 research/assurance-resources/demo.py --alert-only
+python3 research/assurance-resources/demo.py
+python3 research/assurance-resources/demo.py --quality conflict
+python3 research/assurance-resources/demo.py --low-score --tier 3
+```
+
 A flow classifier flags an anomaly. The reviewer still needs to know which function was involved, whether the provider falls within scope and what happened after the alert. For 6(2)(b), an investigation record and its disposition help answer that last question. A probability alone cannot.
 
 ## Legal framework and scope checks

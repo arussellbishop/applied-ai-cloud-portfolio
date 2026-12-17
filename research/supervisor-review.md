@@ -8,6 +8,8 @@ I am seeking guidance on selecting **one** doctoral question, establishing its o
 
 ## 5G security and computational law
 
+[5G research proposal](assurance-resources/proposal.md) · [Synthetic experiment and results](assurance-resources/study.md) · [Run the demonstrator](assurance-resources/README.md)
+
 [Statutory framework and worked example](assurance-resources/legal-framework.md) · [Regulation 6 and Code measures](assurance-resources/crosswalk.csv)
 
 **Uncertainty-aware computational legal reasoning and independent evidence verification for 5G telecommunications security assurance**

@@ -1,0 +1,177 @@
+{
+  "results": [
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "CHECK_MEASURE_DATES",
+      "contextual": false,
+      "decision": "REQUEST_EVIDENCE",
+      "evidence": "03",
+      "expected": "REQUEST_EVIDENCE",
+      "fields_only": false,
+      "id": "A",
+      "missing": [
+        "disposition",
+        "investigation"
+      ],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "CHECK_MEASURE_DATES",
+      "contextual": true,
+      "decision": "HUMAN_REVIEW",
+      "evidence": "04",
+      "expected": "HUMAN_REVIEW",
+      "fields_only": true,
+      "id": "B",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "REFRESH",
+      "evidence": "13",
+      "expected": "REFRESH",
+      "fields_only": true,
+      "id": "C",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "ESCALATE",
+      "evidence": "14",
+      "expected": "ESCALATE",
+      "fields_only": true,
+      "id": "D",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "ABSTAIN",
+      "evidence": "15",
+      "expected": "ABSTAIN",
+      "fields_only": true,
+      "id": "E",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "CHECK_SCOPE",
+      "evidence": "16",
+      "expected": "CHECK_SCOPE",
+      "fields_only": true,
+      "id": "F",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "CHECK_REG16",
+      "evidence": "04",
+      "expected": "CHECK_REG16",
+      "fields_only": true,
+      "id": "G",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "REVIEW_REG16_EXEMPTION",
+      "evidence": "04",
+      "expected": "REVIEW_REG16_EXEMPTION",
+      "fields_only": true,
+      "id": "H",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "VOLUNTARY_CODE",
+      "contextual": true,
+      "decision": "HUMAN_REVIEW",
+      "evidence": "04",
+      "expected": "HUMAN_REVIEW",
+      "fields_only": true,
+      "id": "I",
+      "missing": [],
+      "score": 0.1,
+      "score_only": false,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    },
+    {
+      "candidate_measures": "M16.21|M16.22",
+      "code_context": "UNRESOLVED",
+      "contextual": false,
+      "decision": "CHECK_LAW_VERSION",
+      "evidence": "04",
+      "expected": "CHECK_LAW_VERSION",
+      "fields_only": true,
+      "id": "J",
+      "missing": [],
+      "score": 0.9,
+      "score_only": true,
+      "source": "https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b"
+    }
+  ],
+  "scope": "synthetic development examples only",
+  "sha256": {
+    "cases.csv": "12bdece6590741861e280e580d8894d21d43d2c668cf300533f7554f99c0ec46",
+    "challenge.csv": "5ab4460530d7070214d5940d5514e61e7726c976b7bcac8018096c4fc5b7656e",
+    "check.py": "89214b65fa726ee73daebe6d649fdc6f69ff5913fc422a44bd057997c1520c74",
+    "crosswalk.csv": "aa306045174080c0dd575a181fa2f83c34a835ec01c7a3b27e2914e9fc144c91",
+    "evidence.csv": "ab8d5026d197a02c0a5663d74f35a997ff81c62e6a914729d00469b439dae616",
+    "experiment.csv": "54df182f6fdaffca413df9bc147aed58ccc331edb91fa93735ab30d0b008f7b2",
+    "flow-training.csv": "f10d58106c469fc3455ba59080ad1bee20951886228d4bf163e73a62f641e793",
+    "legal_review.py": "a5b99d1d35408a8a36698296f08eed0f25cfd66f52ab05560d05c21622b6af5f",
+    "reproduce.py": "2ab3003eff3b6b22f9f2bc9f5ec4f25542ca8bcf6de8f36bf5f5c2f6185d777b",
+    "sources.csv": "f0c8cce26870de88eeb8819f291b0cfc19213dbf2e022df41841b85d533fa2a3"
+  },
+  "summary": {
+    "contextual": {
+      "missed": 0,
+      "referred": 2,
+      "unsupported": 0
+    },
+    "fields_only": {
+      "missed": 0,
+      "referred": 9,
+      "unsupported": 7
+    },
+    "score_only": {
+      "missed": 1,
+      "referred": 9,
+      "unsupported": 8
+    }
+  }
+}

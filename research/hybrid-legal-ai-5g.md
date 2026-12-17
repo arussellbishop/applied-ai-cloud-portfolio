@@ -1,5 +1,7 @@
 # Hybrid Legal AI - 5G Cybersecurity and Computational Law
 
+[5G research proposal](assurance-resources/proposal.md) · [Synthetic experiment and results](assurance-resources/study.md) · [Run the demonstrator](assurance-resources/README.md)
+
 [Statutory framework and worked example](assurance-resources/legal-framework.md) · [Regulation 6 and Code measures](assurance-resources/crosswalk.csv)
 
 [Regulation 6 evidence worksheet, ISO references and offline tests](assurance-resources/README.md) · [Replication protocol for six research programmes](assurance-resources/protocol.md)

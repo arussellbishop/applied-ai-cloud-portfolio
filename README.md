@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[5G research proposal](research/assurance-resources/proposal.md) · [Synthetic experiment and results](research/assurance-resources/study.md) · [Run the demonstrator](research/assurance-resources/README.md)
+
 ## Research for PhD supervision
 
 Adrian Peter Russell-Bishop studies how much confidence a reviewer can place in an AI system’s evidence. Two case studies and one emerging project approach that question from different disciplines.
