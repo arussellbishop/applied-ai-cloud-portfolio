@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: evidence-based autonomous AI verification
 
+[Supervisor brief and proposed experiment](supervisor-review.md#autonomous-ai-verification) · [All six proposals](index.md#supervisors)
+
 **Status:** supervisor-ready proposal candidate; not an accepted doctoral
 project and not yet proven original research.
 

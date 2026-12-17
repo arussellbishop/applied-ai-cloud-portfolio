@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: 5G computational law and regulatory assurance
 
+[Supervisor brief and proposed experiment](supervisor-review.md#5g-security-and-computational-law) · [All six proposals](index.md#supervisors)
+
 **Status:** supervisor-ready interdisciplinary proposal candidate; active
 research direction, not legal advice, provider certification or an accepted
 doctoral project.

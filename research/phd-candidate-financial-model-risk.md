@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: financial HMM model-risk reliability
 
+[Supervisor brief and proposed experiment](supervisor-review.md#financial-ai-and-model-risk) · [All six proposals](index.md#supervisors)
+
 **Status:** potential empirical doctoral candidate; strongest completed MSc
 research foundation; supervisor selection required.
 

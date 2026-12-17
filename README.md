@@ -1,13 +1,16 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
-Applied AI, agentic systems, regulatory assurance and telecommunications
-engineering evidence presented through one recruiter- and supervisor-facing
-portfolio. Each project is labelled as implemented engineering, executed test,
-synthetic pilot, preliminary real-data evaluation or proposed research.
+## Research for PhD supervision
 
-**5G security and computational law** · [Explore the research materials](research/assurance-resources/README.md) · [Regulation 6 evidence matrix](research/assurance-resources/evidence.csv) · [Replication protocol](research/assurance-resources/protocol.md)
+Adrian Peter Russell-Bishop studies how much confidence a reviewer can place in an AI system’s evidence. Two case studies and one emerging project approach that question from different disciplines.
 
-The worksheet connects ten regulatory questions to evidence a reviewer could request. Twelve synthetic examples show when to request more information or refer a case for human review.
+| Research | Evidence available for review |
+|---|---|
+| [5G security and computational law](research/supervisor-review.md#5g-security-and-computational-law) | A preliminary study shows how the evaluation design changes classification accuracy. A separate Regulation 6 demonstrator tests when to seek more evidence. |
+| [Financial AI and model risk](research/supervisor-review.md#financial-ai-and-model-risk) | Awarded MSc research on 857 weekly observations, with a replay of principal outputs and documented negative findings. |
+| [Autonomous AI verification](research/supervisor-review.md#autonomous-ai-verification) | Emerging research. A 48-case synthetic comparison shows the cost of abstaining when task evidence is weak. |
+
+[Read the research questions and methods](research/supervisor-review.md) · [All six doctoral options](research/index.md#supervisors) · [Regulation 6 worksheet](research/assurance-resources/evidence.csv) · [Replication protocol](research/assurance-resources/protocol.md)
 
 ## Professional profile
 
@@ -61,7 +64,7 @@ Navigation: [Recruiters and employers](recruiter/FINAL_RECRUITER_SUMMARY.md) ·
 | [Cloud / Multi-Cloud Platform](case-studies/aws-cloud-architecture.md): verifiable, recoverable releases | Lightsail, Docker, Caddy, GitHub CI and Terraform references | Measured zero observed interruption; isolated unhealthy candidate; rollback evidence | Single host; HTTP only; Azure/GCP undeployed |
 | [AWS AI / Cloud Capstone](aws-capstone/FINAL_VALIDATION.md): governed cloud validation | GitHub OIDC, least privilege, exact-SHA CI, security and cost guardrails | Final sanitized validation and stability records | No new recurring capstone cost; no retained inference workload |
 | [AiOS and agent verification](case-studies/ai-operating-system.md): resilient governed agent delivery | Linux/SSH/tmux, provider failover, evidence routing and recovery controls | Historical failover records, controlled pilots and shared verification tests | Independent task outcomes and scientific generalisation remain open |
-| [Secure AUT telecommunications](research/hybrid-legal-ai-5g.md): secure communications and regulatory evidence | Asterisk/SIP, TLS/SRTP, voice AI, FourC governance and sanitised AUT evidence | Checksum-verified sanitised evidence and acceptance records | No carrier-grade, provider-compliance or unrestricted-production claim |
+| [Secure AUT telecommunications](research/pbx-secure-communications.md): secure communications and regulatory evidence | Asterisk/SIP, TLS/SRTP, voice AI, FourC governance and sanitised AUT evidence | Checksum-verified sanitised evidence and acceptance records | No carrier-grade, provider-compliance or unrestricted-production claim |
 | [Hybrid Legal AI and 5G assurance](research/hybrid-legal-ai-5g.md): connect network observations to bounded regulatory reasoning | RF/ML evidence, uncertainty, provenance, OPA/Z3 and Regulation 6 demonstrator | Preliminary Kaggle derivative evaluation and five controlled regulatory scenarios | Dataset is not proven official-archive equivalent; legal interpretation requires review |
 | [Financial HMM model risk](research/financial-model-risk.md): reliable regime evaluation | HMM, baselines, walk-forward controls and SHAP audit | Frozen MSc/Financial Lab evidence and model-risk findings | New replication is gated by SHAP provenance reconciliation |
 | [Private AI Governance Workstation](case-studies/private-ai-governance-workstation.md): offline evidence-linked governance and assurance | Bootable local Linux, Ollama, hybrid FTS5/embedding RAG, source metadata and governance evidence model | 11 source records, 305 indexed chunks, 305 embeddings and controlled hybrid validation | Local prototype; encryption, portability and expanded evaluation remain gates before real client data |

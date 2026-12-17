@@ -6,6 +6,8 @@ This is the academic and professional research entry point for the portfolio.
 It is intended to be readable by a recruiter, technical employer or PhD
 supervisor without requiring inspection of every repository.
 
+**For prospective supervisors** · [Compare the three featured studies](supervisor-review.md) or [browse all six proposals](#supervisors).
+
 ## Recruiters
 
 Four laboratories demonstrate governed agentic engineering, AI assurance,
@@ -33,24 +35,16 @@ descriptions use sanitised summaries only.
 
 ## Supervisors
 
-The first three programmes remain doctoral working options. Hybrid Legal AI is
-also an active proposed doctoral research direction, pending official
-fields-preserved 5G-NIDD acquisition and integrity verification. No programme
-currently claims doctoral originality.
+The first two studies have the strongest existing empirical evidence. The third has controlled synthetic results. The remaining three are alternative directions. This order reflects evidence maturity and leaves the choice of thesis open.
 
-### Supervisor review route
-
-1. Autonomous AI verification — principal methodological candidate; synthetic
-   pilots and verification tooling exist, but independent execution outcomes
-   remain required.
-2. Hybrid Legal AI and 5G assurance — working interdisciplinary demonstrator;
-   preliminary derivative-data results and five bounded regulatory scenarios
-   are available, but official dataset equivalence and provider/legal
-   validation remain open.
-3. AI governance assurance — synthetic evidence-led demonstrator; human
-   adjudication and ethics approval remain outstanding.
-4. Financial HMM model risk — awarded MSc evidence and clean replay preserved;
-   post-MSc replication is isolated from the submission.
+| Proposed study | Question for supervision |
+|---|---|
+| [Uncertainty-aware computational legal reasoning and independent evidence verification for 5G telecommunications security assurance](phd-candidate-5g-computational-law.md) | Can independent reviewers establish a defensible reference for regulatory evidence? |
+| [Reliability, regime stability and model-risk sensitivity in walk-forward financial Hidden Markov Models](phd-candidate-financial-model-risk.md) | Which stability test would establish a contribution beyond the MSc? |
+| [Evidence-based verification and calibrated abstention for autonomous AI task completion under uncertain and degraded evidence](phd-candidate-autonomous-verification.md) | What completion coverage is useful at an acceptable error rate? |
+| [Persistent autonomous AI and cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Can transfer be distinguished from retrieval under equal compute budgets? |
+| [Evidence-governed voice AI and resilient communications under degraded connectivity and uncertain retrieval](phd-candidate-fourc-resilient-voice-ai.md) | Which connectivity failures can be tested reproducibly with physical clients? |
+| [Does evidence-led AI assurance improve the detection of missing, contradictory and unreliable governance evidence?](phd-candidate-governance-assurance.md) | Can independent reviewers assess governance evidence consistently under an approved ethics protocol? |
 
 ### Strong AUT technical evidence
 
@@ -64,25 +58,6 @@ carrier-scale or production claims are made.
 
 See the [nine-project completion roadmap](nine-project-completion-roadmap.md)
 for the exact remaining work, dependencies and acceptance boundaries.
-
-### Focused doctoral-candidate proposals
-
-- [Autonomous AI verification proposal](phd-candidate-autonomous-verification.md)
-- [5G computational-law proposal](phd-candidate-5g-computational-law.md)
-- [FourC resilient voice-AI proposal](phd-candidate-fourc-resilient-voice-ai.md)
-- [AI governance assurance proposal](phd-candidate-governance-assurance.md)
-- [Financial HMM model-risk proposal](phd-candidate-financial-model-risk.md)
-
-These proposals state the candidate contribution, end-to-end method, existing
-evidence, unresolved validation, supervision needs and practical solutions to
-known limitations. They are prepared for supervisor assessment, not presented
-as already accepted doctoral research. The supervisor can now select from five
-credible doctoral directions rather than being limited to two preselected
-options.
-
-Secure AUT communications, PBX, resilience and Network Security Lab evidence
-provide application context and engineering support. They are presented as
-sanitised technical evidence, not as completed doctoral research.
 
 ## Nine-priority supervisor map
 
@@ -98,18 +73,11 @@ See the [full nine-project evidence overview](priority-projects.md).
 | Autonomous AI verification | Verification interface, synthetic pilots, leakage checks and abstention analysis | Independent task outcomes pending |
 | AI governance assurance | Synthetic AIMS evidence chain, 60-case suite and adjudication tooling | Ethics and human adjudication pending |
 | Financial HMM model risk | Awarded MSc HMM, clean replay, negative findings and isolated post-MSc runner | Fresh lawful data required for new replication |
-| PhD supervisor portfolio | Four research dossiers and evidence-linked decision questions | Supervisor selects direction; no originality claim made |
+| PhD supervisor portfolio | Six research proposals and evidence-linked decision questions | Supervisor selects direction; no originality claim made |
 
 ## Current programme status
 
-Advance all four programmes independently, preserve negative findings, resolve
-data/licence/ethics gates and publish only approved, sanitised evidence. The
-principal doctoral direction remains undecided pending supervisor assessment;
-no programme is presented as selected or accepted.
-
-The four programmes are not a single completed thesis. They are separate
-research candidates with shared evidence-verification methods and explicit
-limitations.
+Each proposal is a separate possible thesis. Originality requires a literature review and independent evaluation. The [supervisor brief](supervisor-review.md) separates prior work from proposed experiments and records the data and ethics decisions needed before starting.
 
 ## Five commercial pathways
 
