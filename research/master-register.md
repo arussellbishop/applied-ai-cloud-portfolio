@@ -58,6 +58,6 @@ A status change needs the date, method, evidence location, limitations and revie
 
 ## Publication checks · 17 December 2026
 
-Reviewed 9 research CSV files against the [publication manifest](../scripts/reviewed_research.json). Local checks passed on the research files and regression fixtures. [GitHub Actions](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions) records the full run for each commit.
+Reviewed 10 research CSV files including the regulatory crosswalk restored from main against the [publication manifest](../scripts/reviewed_research.json). Local checks passed on the research files and regression fixtures. [GitHub Actions](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions) records the full run for each commit.
 
 For any changed CSV inspect the diff for sensitive data, check the schema and record the reviewed SHA-256 in the manifest in the same commit. Keep completed private forms outside Git. Run `python scripts/validate_publication.py` and `python -m unittest discover -s scripts`. Confirm all workflow conclusions before marking a release verified.

@@ -133,5 +133,15 @@
       "evidence_or_next_check"
     ],
     "sha256": "00036b5218d82519a9576d0f9a530d1df8e605c6721fbb45576f1d5f7112e505"
+  },
+  "research/assurance-resources/crosswalk.csv": {
+    "header": [
+      "clause",
+      "statutory_text",
+      "code_source",
+      "selected_measures",
+      "review_limit"
+    ],
+    "sha256": "aa306045174080c0dd575a181fa2f83c34a835ec01c7a3b27e2914e9fc144c91"
   }
 }

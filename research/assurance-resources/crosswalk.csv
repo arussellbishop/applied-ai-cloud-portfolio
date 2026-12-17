@@ -1,0 +1,11 @@
+clause,statutory_text,code_source,selected_measures,review_limit
+6(1),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-1,CODE11,M16.14|M16.21|M16.22,Access to a security critical function must be established
+6(2)(a),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-a,CODE11,M16.14|M16.18|M16.22,Document automation feasibility separately
+6(2)(b),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-2-b,CODE11,M16.21|M16.22,An alert alone cannot show investigation
+6(3)(a),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-3-a,CODE11,M16.14|M16.17,Equipment association may leave the person unknown
+6(3)(b),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-3-b,CODE11,M16.14,Compare with permissions at event time
+6(3)(c),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-3-c,CODE11,M16.16|M16.18,Delayed analysis cannot demonstrate immediate alerting
+6(3)(d),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-3-d,CODE11,M16.18|M16.21,Check activity coverage as well as latency
+6(3)(e),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-3-e,CODE11,M16.12|M16.17,Verify security and actual retention of the statutory subset
+6(3)(f),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-3-f,CODE11,M16.04|M16.12,A retained log cannot prove interference prevention
+6(4),https://www.legislation.gov.uk/uksi/2022/933/regulation/6#6-4,CODE11,M16.04|M16.17,Check use or intended use and all equipment particulars
