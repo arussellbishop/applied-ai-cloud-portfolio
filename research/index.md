@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
+
 [Research dashboard · current status and remaining work for all six projects](master-register.md)
 
 [Current 5G research plan](assurance-resources/plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.

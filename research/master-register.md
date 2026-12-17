@@ -1,5 +1,7 @@
 # Research dashboard · six doctoral studies
 
+[Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
+
 [Acquisition checklist and remaining access](resources/README.md) · [Dataset receipts](resources/dataset-receipts.csv)
 
 [Research resource acquisition · 100 records](resources/README.md) · [Source and access register](resources/register.csv)
