@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: 5G computational law and regulatory assurance
 
+[Current 5G research plan](assurance-resources/plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.
+
 [Supervisor brief and proposed experiment](supervisor-review.md#5g-security-and-computational-law) · [All six proposals](index.md#supervisors)
 
 **Status:** supervisor-ready interdisciplinary proposal candidate; active

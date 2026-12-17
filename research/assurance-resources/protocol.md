@@ -1,6 +1,12 @@
 # Replication and review protocol
 
-## Dataset admission
+[Current 5G research plan](plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.
+
+## Current input
+
+Use the existing Kaggle copy for exploratory work. A historical replay requires the matching receipt. Do not hold up the independent evidence study for an archive download.
+
+## Official replication only
 
 Start with the [Fairdata file listing](https://etsin.fairdata.fi/dataset/9d13ef28-2ca7-44b0-9950-225359afac65/data) and [dataset DOI](https://doi.org/10.23729/e80ac9df-d9fb-47e7-8d0d-01384a415361). Compare the record with the [data paper](https://doi.org/10.1109/IEEEDATA.2025.3592888). Record the release identifier, licence, attribution, retrieval time in UTC, filenames, bytes and SHA-256 per file. Verify any publisher checksums separately. A local digest identifies a copy but cannot establish origin alone.
 

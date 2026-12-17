@@ -1,5 +1,7 @@
 # When can a 5G alert support a regulatory assessment?
 
+[Current 5G research plan](plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.
+
 [Draft paper and results](study.md) · [PhD proposal](proposal.md) · [Work completed and remaining](progress.md) · [Review prompts for the whole instrument](review-prompts.csv)
 
 ## Reproduce the experiment

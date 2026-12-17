@@ -1,5 +1,7 @@
 # Execution register • 17 December 2026
 
+[Current 5G research plan](plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.
+
 | Stage | Evidence or acceptance criterion | State |
 |---|---|---|
 | 1. Legal scope | [Index](regulations.csv), [review questions](review-prompts.csv) and [selected Code links](crosswalk.csv) | All 16 regulations and Schedule have prompts. Only Regulation 6 has a detailed worksheet. |
