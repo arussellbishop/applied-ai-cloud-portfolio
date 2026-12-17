@@ -1,5 +1,7 @@
 # Research dashboard · six doctoral studies
 
+[Acquisition checklist and remaining access](resources/README.md) · [Dataset receipts](resources/dataset-receipts.csv)
+
 [Research resource acquisition · 100 records](resources/README.md) · [Source and access register](resources/register.csv)
 
 17 December 2026 · [Detailed register and work assignments](master-register.csv) · [Research proposals](index.md)
