@@ -1,5 +1,7 @@
 # Public resources for the six-study programme
 
+[Research resource acquisition · 53 records](resources/README.md) · [Source and access register](resources/register.csv)
+
 17 December 2026. Use publisher-hosted materials in place of requests for private training archives. Free access does not imply permission to redistribute. Keep account details and restricted documents out of Git.
 
 | Study | Source | How to use it |

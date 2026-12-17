@@ -1,5 +1,7 @@
 # Research dashboard · six doctoral studies
 
+[Research resource acquisition · 53 records](resources/README.md) · [Source and access register](resources/register.csv)
+
 17 December 2026 · [Detailed register and work assignments](master-register.csv) · [Research proposals](index.md)
 
 **Current priority.** Check the financial rebuild and autonomous recovery in parallel. Continue independent evidence preparation for 5G. The remaining studies can prepare materials without waiting for those checks.
