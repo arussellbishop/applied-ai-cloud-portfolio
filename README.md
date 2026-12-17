@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Master research register · six studies, dependencies and next actions](research/master-register.md)
+
 [5G research proposal](research/assurance-resources/proposal.md) · [Synthetic experiment and results](research/assurance-resources/study.md) · [Run the demonstrator](research/assurance-resources/README.md)
 
 ## Research for PhD supervision
