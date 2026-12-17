@@ -2,7 +2,7 @@
 
 17 December 2026 · [100-entry register](register.csv) · [Literature screening queue](literature.csv) · [Research dashboard](../master-register.md)
 
-**Six assets confirmed.** Checkmarks identify the copy and evidence available. They do not confer scientific validation or permission to redistribute.
+**Six prior assets confirmed. Private downloads now cover 11 selected datasets and one partial index.** Checkmarks identify the copy and evidence available. They do not confer scientific validation or permission to redistribute.
 
 - [x] [Regulation 6 crosswalk](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/research/assurance-resources/crosswalk.csv) (GitHub blob verified)
 - [x] [Synthetic routing fixtures](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/research/assurance-resources/cases.csv) (GitHub blob verified)
@@ -11,7 +11,26 @@
 - [x] [Governance evidence register](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/projects/iso42001-aims/evidence/evidence-register.csv) (GitHub blob verified)
 - [x] Frozen MSc weekly dataset (private, digest recorded)
 
-Five further items have historical use or local reports only. The remaining 89 entries are sources, candidate tools, datasets or evidence requirements awaiting acquisition or review. No full ISO copy has been inferred from a catalogue link.
+Five items have historical use or local reports only. Two datasets require access. The other 75 entries still need acquisition or review, including licensed standards.
+
+## Dataset checklist · 17 December 2026
+
+[File receipts and SHA-256 digests](dataset-receipts.csv) cover the named extracts. Private Library packages are Network-research.zip, Voice-research.zip and Research-data.zip. Verify rights, copy to AIOS and independently rehash on AUT before experiments. Storage paths in the register are intended destinations. OECD remains open until full records are sourced.
+
+- [x] UNSW — UNSW-NB15 Kaggle mirror
+- [x] TON — TON_IoT network subset and NF-ToN-IoT v2 mirrors
+- [x] NF — NF-UNSW-NB15 v2 mirror
+- [x] AID — AI Incident Database incident table only, 1,882 entries
+- [ ] OECD — OECD sample index only, 20 incident links. Full records outstanding
+- [x] SWE — SWE-bench Verified test split
+- [x] LIBRI — LibriSpeech test-clean
+- [x] VB — VoiceBench CommonEval split
+- [x] FRED — FRED FEDFUNDS and DTWEXBGS
+- [x] ALFRED — ALFRED GDP, two dated requests and one latest snapshot. Confirm vintage metadata before replay
+- [x] BOE — Bank of England Bank Rate history, 259 changes
+- [x] ARC — ARC-AGI public training and evaluation, 800 tasks
+- [ ] GAIA — GAIA requires approved Hugging Face access (HTTP 401)
+- [ ] VOICE — Common Voice requires access through Mozilla Data Collective
 
 ## Work by study
 
