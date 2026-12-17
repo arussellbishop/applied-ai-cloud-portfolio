@@ -25,7 +25,9 @@ patterns.update({
     'mesh-ipv6': r'fd7a:' + r'115c:[0-9a-fA-F:]+',
 })
 errors = []
-manifest = json.loads((root / 'scripts/reviewed_research.json').read_text(encoding='utf-8'))
+manifest_path = root / 'scripts/reviewed_research.json'
+# A standalone scan without a manifest grants zero research exceptions.
+manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
 
 
 def reviewed_csv(path):
