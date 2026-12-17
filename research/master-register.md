@@ -2,6 +2,8 @@
 
 **Next project after AIOS/AUT persistence acceptance** · [Verifiable autonomous discovery on resource-constrained systems](next-project.md) · Future proposal, pending activation.
 
+[Academic plan and handover](next-project-plan.md) · [Separate requirements register · VD-01–24](next-project-requirements.csv)
+
 [Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
 
 [Acquisition checklist and remaining access](resources/README.md) · [Dataset receipts](resources/dataset-receipts.csv)
