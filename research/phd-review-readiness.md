@@ -1,6 +1,6 @@
 # Six-candidate supervisor review readiness
 
-[Master research register · six studies, dependencies and next actions](master-register.md)
+[Research dashboard · current status and remaining work for all six projects](master-register.md)
 
 Updated 2026-12-10. Based on the six proposal pages, research index and nine-project roadmap; not a live audit of local artifacts.
 
@@ -70,3 +70,5 @@ Before any held-out run, record candidate/protocol revision, artifact manifest h
 - 2026-12-16: GA-01 evidence mapping versus rule conformance diagnostic (4b4bb1b226e6fe13a3727c9e0b5561f0d058fd1d); exact candidate commit readback verified. 2026 journal publisher methods checked; proposed only, no execution or readiness upgrade. Independent reference mapping and reliability acceptance remain outstanding. Next rotation: FourC or 5G blocker review. Watch/email outputs not inspected; no local execution.
 
 - 2026-12-17: FC-01 six benchmark bibliographic records rechecked and transient-effect audit proposed (8e907f04773af5c6fc77a17f816b674c9a9c5e78); exact candidate commit readback verified. ASRU publisher full text and benchmark licences pending. No experiments or readiness upgrade. Next rotation: 5G archive availability or cross-domain independent fixture admission. No local execution; watch/email outputs not inspected.
+
+- 2026-12-17 · FM-01 local backfill reported through 11 December (880 rows). Follow the [dashboard](master-register.md) for verification. No independent scoring or readiness upgrade.

@@ -1,24 +1,33 @@
-# Master research register
+# Research dashboard · six doctoral studies
 
-17 December 2026 · [Current work and acceptance criteria for all six studies](master-register.csv) · [Research proposals](index.md)
+17 December 2026 · [Detailed register and work assignments](master-register.csv) · [Research proposals](index.md)
 
-The public CSV is the programme record. The first action is to recover existing evidence before commissioning more experiments. Project order reflects research priority. Run the recovery check alongside the two lead studies because distributed work depends on it.
+**Current priority.** Check the financial rebuild and autonomous recovery in parallel. Continue independent evidence preparation for 5G. The remaining studies can prepare materials without waiting for those checks.
 
-| Study | Evidence today | Next decision |
-|---|---|---|
-| [CL-01 · 5G computational law](phd-candidate-5g-computational-law.md) | Derivative ML results and Regulation 6 software checks | Independent evidence on whether an investigation can be assessed |
-| [FM-01 · Financial HMM model risk](phd-candidate-financial-model-risk.md) | 857 weekly observations and principal replay outputs. SHAP surrogate discrepancy open. | Identify whether the 102-byte difference reflects schema or content. |
-| [AV-01 · Autonomous verification](phd-candidate-autonomous-verification.md) | 48-case fixture and separate 40-case report. Historical failover evidence. | Independent completion outcomes and demonstrated recovery |
-| [GA-01 · AI governance assurance](phd-candidate-governance-assurance.md) | 60-case evaluation and ISO 42001 demonstrator | Independent adjudication and licensed clause verification |
-| [FC-01 · FourC resilient communications](phd-candidate-fourc-resilient-voice-ai.md) | Voice bridge and historical communications evidence | Physical audio and independent recovery evidence |
-| [CD-01 · Cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Transfer study design only | Independent source and target tasks plus a reliable runner |
+This is a dated public snapshot. Local service results are operator reports. No live telemetry, restricted datasets or reviewer identities are published here.
 
-## Work sequence
+| Study | Stage | Work available now | Evidence still needed |
+|---|---|---|---|
+| [CL-01 · 5G computational law](phd-candidate-5g-computational-law.md) | Pilot | Reconcile Kaggle digest and split records. Keep the [independent review](assurance-resources/independent-review.md) separate. | Independent author, two reviewers and ethics determination before participant work. |
+| [FM-01 · Financial HMM model risk](phd-candidate-financial-model-risk.md) | Backfill reported | Compare regenerated historical features with frozen values before copying the prefix. Resolve the SHAP file discrepancy. | Independent date and feature checks, source rights and a locked analysis plan. |
+| [AV-01 · Autonomous verification](phd-candidate-autonomous-verification.md) | Recovery tests reported | Reconcile the two executions of the watchdog package. Compare attempt IDs and resulting changes. | Two distinct assignments, independently checked end states and no duplicate effects after interruption. |
+| [GA-01 · AI governance assurance](phd-candidate-governance-assurance.md) | Synthetic study | Remove answer keys from the 60 cases. Check for leakage and verify standards references. | Separate adjudication, agreed scoring and approval for human participation. |
+| [FC-01 · FourC resilient communications](phd-candidate-fourc-resilient-voice-ai.md) | Prototype | Prepare baseline calls and interrupted-call tests. Define latency limits before measurement. | Approved physical test window, two-way audio, measured recovery and no repeated action. |
+| [CD-01 · Cross-domain discovery](phd-candidate-cross-domain-discovery.md) | Design only | Define the retrieval baseline and equal compute budget. | Independent sealed task families and AV-01 recovery evidence before distributed trials. |
 
-1. **Reuse existing inputs.** Reconcile CL-DATA and FM-BASE with existing manifests. Use the Kaggle derivative now for exploration under the [5G plan](assurance-resources/plan.md). The official archive is conditional on temporal, capture-level or official replication claims.
-2. **Establish external reference evidence.** Follow the [investigation review protocol](assurance-resources/independent-review.md). Agree the research question, lawful data access and ethics route before recruiting anyone. An independent computer replay establishes portability only.
-3. **Verify operational recovery.** Record the AV-01 end state before relying on distributed execution. Prepare GA-01 and FC-01 materials in parallel. Keep CD-01 at proposal stage until the independent tasks and runner exist.
-4. **Compare fairly.** For each study record the closest competing method, falsifiable hypothesis, primary outcome, exclusions, budget and uncertainty method before unsealing outcomes. Preserve negative results.
+## FM-01 · what changed
+
+The AIOS report records 14 instruments, three baskets and seven refreshed feature files through 15–16 December. The frozen MSc series retains 857 rows. Its separate research copy gained 23 weeks through Friday 11 December, reaching 880 rows. A repeat added zero rows. Eight ingestion checks passed locally. Settlement, OHLC and holiday warnings remain in scope for review.
+
+**Next scheduled checks, UTC.** Inspect the 07:00 daily run and the Saturday 19 December 09:00 weekly run. Verify coverage through 18 December if all four inputs support it. A new row is appropriate only when the source observations are complete. Otherwise record the limiting source and preserve the previous end date.
+
+[Financial validation checklist](financial-model-risk.md) · [5G evidence plan](assurance-resources/plan.md)
+
+## Human input
+
+- **Now, if available:** confirm library entitlement for restricted standards. Public-source work can continue.
+- **Before dossier scoring:** agree independent authorship, reviewers and institutional requirements with a supervisor.
+- **When the call protocol is ready:** arrange access to the existing handsets. No new equipment requested.
 
 ## Shared resources
 
@@ -26,7 +35,7 @@ The public CSV is the programme record. The first action is to recover existing 
 |---|---|
 | CL-DATA | Derivative provenance, splits, feature exclusions and digests |
 | CL-REVIEW | Independent author and reviewers, ethics and access decisions |
-| FM-BASE / FM-NEW | Frozen MSc evidence and separate licensed follow-on data |
+| FM-BASE / FM-NEW | Frozen MSc evidence and separate research series with usage rights to confirm |
 | AV-LOG / AV-REF | Recovery receipts and independent task outcomes |
 | GA-CASES / SH-ISO | Blinded governance packets and authorised standards verification |
 | FC-LAB / CD-PAIR | Endpoint acceptance and independent cross-domain task families |
