@@ -1,8 +1,51 @@
-# Research resource acquisition
+# Acquisition dashboard · all six studies
 
-17 December 2026 · [Downloadable 53-entry register](register.csv) · [Research dashboard](../master-register.md) · [Existing legal evidence worksheet](../assurance-resources/evidence.csv)
+17 December 2026 · [100-entry register](register.csv) · [Literature screening queue](literature.csv) · [Research dashboard](../master-register.md)
 
-The register covers all six studies. It distinguishes the publisher’s offer from possession of a local copy. All AIOS storage keys are proposed. No local receipt has been supplied for this acquisition run. Keep licensed texts, data and account information off GitHub.
+**Six assets confirmed.** Checkmarks identify the copy and evidence available. They do not confer scientific validation or permission to redistribute.
+
+- [x] [Regulation 6 crosswalk](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/research/assurance-resources/crosswalk.csv) (GitHub blob verified)
+- [x] [Synthetic routing fixtures](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/research/assurance-resources/cases.csv) (GitHub blob verified)
+- [x] [Synthetic run reference](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/research/assurance-resources/reference.json) (GitHub blob verified)
+- [x] [Formal checker source](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/research/assurance-resources/formal.py) (GitHub blob verified)
+- [x] [Governance evidence register](https://github.com/arussellbishop/applied-ai-cloud-portfolio/blob/33a033448715b67e7458c644ada65df352ed9f2d/projects/iso42001-aims/evidence/evidence-register.csv) (GitHub blob verified)
+- [x] Frozen MSc weekly dataset (private, digest recorded)
+
+Five further items have historical use or local reports only. The remaining 89 entries are sources, candidate tools, datasets or evidence requirements awaiting acquisition or review. No full ISO copy has been inferred from a catalogue link.
+
+## Work by study
+
+| Study | Data and benchmarks | Independent evidence still needed |
+|---|---|---|
+| CL-01 | [UNSW-NB15](https://research.unsw.edu.au/projects/unsw-nb15-dataset) · [TON_IoT](https://research.unsw.edu.au/projects/toniot-datasets) · [NF-UNSW-NB15](https://www.cyber.uq.edu.au/project/machine-learning-based-nids-datasets) | Independent dated investigation packets and adjudication |
+| FM-01 | [FRED](https://fred.stlouisfed.org/) · [ALFRED](https://alfred.stlouisfed.org/help/downloaddata) · [Bank of England database](https://www.bankofengland.co.uk/boeapps/database/) | Financial comparator and vintage history |
+| AV-01 | [AI Incident Database](https://incidentdatabase.ai/) · [SWE-bench Verified](https://huggingface.co/datasets/princeton-nlp/SWE-bench_Verified) · [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) | Failure logs and independent task outcomes |
+| GA-01 | [AI Incident Database](https://incidentdatabase.ai/) · [OECD AI Incidents Monitor](https://oecd.ai/en/incidents) | External audit reports and independent criteria |
+| FC-01 | [TON_IoT](https://research.unsw.edu.au/projects/toniot-datasets) · [LibriSpeech](https://openslr.org/12) · [Mozilla Common Voice](https://datacollective.mozillafoundation.org/) · [VoiceBench implementation](https://github.com/MatthewCYM/VoiceBench/blob/main/README.md) | Physical call and recovery records |
+| CD-01 | [GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) · [ARC-AGI](https://github.com/fchollet/ARC-AGI) | Independent transfer tasks and competing implementations |
+
+## Software and literature
+
+Inventory these tools on the intended host before installation. Check versions, licences and CPU compatibility. DVC is conditional on a demonstrated need.
+
+- [ ] [Zotero](https://www.zotero.org/) — Deduplicate papers (AV-01, CD-01, CL-01, FC-01, FM-01, GA-01)
+- [ ] [RDFLib](https://rdflib.readthedocs.io/) — Represent linked evidence (CL-01, CD-01)
+- [ ] [pySHACL](https://github.com/RDFLib/pySHACL/) — Validate graph constraints (CL-01, CD-01)
+- [ ] [OPA](https://www.openpolicyagent.org/) — Reconcile existing Rego rules (CL-01, GA-01)
+- [ ] [Z3](https://github.com/Z3Prover/z3/) — Verify local solver version (CL-01, AV-01)
+- [ ] [MLflow](https://mlflow.org/) — Check existing tracking before adoption (FM-01, CL-01, AV-01)
+- [ ] [DuckDB](https://duckdb.org/) — Read local tables (FM-01, CL-01)
+- [ ] [Optuna](https://optuna.org/) — Training-only parameter selection (FM-01, CL-01)
+- [ ] [statsmodels](https://www.statsmodels.org/) — Statistical baselines (FM-01)
+- [ ] [pytest](https://docs.pytest.org/) — Regression testing (AV-01, CD-01, CL-01, FC-01, FM-01, GA-01)
+- [ ] [DVC](https://dvc.org/) — Optional if manifests insufficient (AV-01, CD-01, CL-01, FC-01, FM-01, GA-01)
+- [ ] [JupyterLab](https://jupyter.org/) — Reproducible analysis (AV-01, CD-01, CL-01, FC-01, FM-01, GA-01)
+
+The literature queue begins with six references. Screen 15–25 relevant papers per study as a planning target. Deduplicate by DOI or canonical URL, retain shared study IDs and record publication type, full-text access, inclusion reason, comparator, baseline, mathematical assumptions, available code, contradictory findings and the remaining research gap. A title match does not count as a reviewed paper.
+
+## How to tick off acquisitions
+
+Run `python3 check.py` after collection. It checks private collector receipts against file digests and prints local status without exporting paths or modifying the public register. It does not install packages or download benchmarks. For manual acquisitions use [receipts.csv](receipts.csv) privately. Send only approved digest or version evidence to staging. Record the location class and date in the CSV before changing a public checkbox. Recheck totals when updating. Never commit restricted files or reviewer identities.
 
 ## Start with an actual investigation
 
