@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Research resource acquisition · 53 records](research/resources/README.md) · [Source and access register](research/resources/register.csv)
+
 [Research dashboard · current status and remaining work for all six projects](research/master-register.md)
 
 [5G research proposal](research/assurance-resources/proposal.md) · [Synthetic experiment and results](research/assurance-resources/study.md) · [Run the demonstrator](research/assurance-resources/README.md)
