@@ -55,3 +55,9 @@ Use [official public resources](public-resources.md) first. Treat previously use
 Use main as the published record and staging for proposed revisions. Reconcile by study ID before promoting changes. Preserve existing experiment IDs, source versions and prior results. The separate proposal-readiness history records scholarly review activity. Machine work listed here is proposed. Execution belongs to the existing local scheduler after checking for equivalent jobs.
 
 A status change needs the date, method, evidence location, limitations and reviewer. A commit alone cannot advance scientific readiness. Keep private locations, consent records, licences, answer keys and raw logs outside Git. Publish sanitised receipts only. No equipment purchase or service change is implied.
+
+## Publication checks · 17 December 2026
+
+Reviewed 16 research CSV files against the [publication manifest](../scripts/reviewed_research.json). Local checks passed on the research files and regression fixtures. [GitHub Actions](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions) records the full run for each commit.
+
+For any changed CSV inspect the diff for sensitive data, check the schema and record the reviewed SHA-256 in the manifest in the same commit. Keep completed private forms outside Git. Run `python scripts/validate_publication.py` and `python -m unittest discover -s scripts`. Confirm all workflow conclusions before marking a release verified.

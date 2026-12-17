@@ -1,6 +1,9 @@
 from pathlib import Path
 import re
 import sys
+import csv
+import hashlib
+import json
 
 root = Path(__file__).resolve().parents[1]
 text_files = [p for p in root.rglob('*') if p.is_file() and '.git' not in p.parts and '.terraform' not in p.parts and 'node_modules' not in p.parts]
@@ -22,7 +25,33 @@ patterns.update({
     'mesh-ipv6': r'fd7a:' + r'115c:[0-9a-fA-F:]+',
 })
 errors = []
-extensions = {'.md', '.html', '.yml', '.yaml', '.py', '.txt', '.tf', '.hcl', '.json', '.mmd', '.mjs', '.js', '.cjs', '.sh'}
+manifest = json.loads((root / 'scripts/reviewed_research.json').read_text(encoding='utf-8'))
+
+
+def reviewed_csv(path):
+    relative = path.relative_to(root).as_posix()
+    record = manifest.get(relative)
+    if not record or path.is_symlink() or path.resolve() != path:
+        return False
+    try:
+        with path.open(encoding='utf-8', newline='') as stream:
+            rows = csv.reader(stream, strict=True)
+            header = next(rows, None)
+            if not header or header != record['header']:
+                return False
+            for row in rows:
+                if len(row) != len(header) or any(
+                    cell.lstrip().startswith(('=', '+', '-', '@')) or
+                    any(ch in cell for ch in ('\x00', '\r', '\n')) for cell in row
+                ):
+                    return False
+    except (UnicodeError, csv.Error, OSError):
+        return False
+    return hashlib.sha256(path.read_bytes()).hexdigest() == record['sha256']
+
+
+
+extensions = {'.csv', '.md', '.html', '.yml', '.yaml', '.py', '.txt', '.tf', '.hcl', '.json', '.mmd', '.mjs', '.js', '.cjs', '.sh'}
 # Only the explicitly chosen fictional CIDRs are allowed, and only in IaC files.
 synthetic_cidrs = {'10.' + '42.0.0/16', '10.' + '42.1.0/24', '10.' + '43.1.0/24', '10.' + '42.0.10/32'}
 for path in text_files:
@@ -65,6 +94,8 @@ for p in root.rglob('*'):
             'projects/iso42001-aims',
         )
         reviewed_data = any(str(p.relative_to(root)).startswith(prefix) for prefix in reviewed_data_prefixes)
+        if p.suffix.lower() == '.csv' and p.relative_to(root).parts[0] == 'research':
+            reviewed_data = reviewed_csv(p)
         if p.suffix.lower() in {'.csv', '.parquet', '.sqlite', '.db', '.zip', '.tar', '.gz', '.log', '.bak'} and not reviewed_data:
             errors.append(f'unreviewed-data-or-debug-artifact: {p.relative_to(root)}')
 if errors:

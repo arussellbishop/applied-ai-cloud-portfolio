@@ -1,0 +1,218 @@
+{
+  "research/assurance-resources/cases.csv": {
+    "header": [
+      "id",
+      "clause",
+      "provider",
+      "scope_confirmed",
+      "quality",
+      "present",
+      "expected"
+    ],
+    "sha256": "12bdece6590741861e280e580d8894d21d43d2c668cf300533f7554f99c0ec46"
+  },
+  "research/assurance-resources/challenge.csv": {
+    "header": [
+      "id",
+      "clause",
+      "provider",
+      "scope_confirmed",
+      "quality",
+      "present"
+    ],
+    "sha256": "5ab4460530d7070214d5940d5514e61e7726c976b7bcac8018096c4fc5b7656e"
+  },
+  "research/assurance-resources/crosswalk.csv": {
+    "header": [
+      "clause",
+      "statutory_text",
+      "code_source",
+      "selected_measures",
+      "review_limit"
+    ],
+    "sha256": "aa306045174080c0dd575a181fa2f83c34a835ec01c7a3b27e2914e9fc144c91"
+  },
+  "research/assurance-resources/evidence.csv": {
+    "header": [
+      "clause",
+      "scope",
+      "review_question",
+      "required_fields",
+      "comparison_sources",
+      "counterexample"
+    ],
+    "sha256": "ab8d5026d197a02c0a5663d74f35a997ff81c62e6a914729d00469b439dae616"
+  },
+  "research/assurance-resources/experiment.csv": {
+    "header": [
+      "id",
+      "burst",
+      "unusual_peer",
+      "evidence_id",
+      "event_date",
+      "micro",
+      "tier",
+      "expected"
+    ],
+    "sha256": "54df182f6fdaffca413df9bc147aed58ccc331edb91fa93735ab30d0b008f7b2"
+  },
+  "research/assurance-resources/flow-training.csv": {
+    "header": [
+      "burst",
+      "unusual_peer",
+      "anomaly"
+    ],
+    "sha256": "f10d58106c469fc3455ba59080ad1bee20951886228d4bf163e73a62f641e793"
+  },
+  "research/assurance-resources/regulations.csv": {
+    "header": [
+      "provision",
+      "official_text",
+      "topic",
+      "example_for_reviewer",
+      "coverage"
+    ],
+    "sha256": "b8510421334bbe0b7175ac103597fc71fc8ce91655ea364d6661c7fcc7ec2040"
+  },
+  "research/assurance-resources/review-form.csv": {
+    "header": [
+      "packet_id",
+      "family_id",
+      "packet_sha256",
+      "review_cutoff",
+      "reviewer_code",
+      "review_round",
+      "scope_basis",
+      "authority_version",
+      "pinpoint",
+      "label",
+      "evidence_ids",
+      "rationale",
+      "missing_information",
+      "uncertainty",
+      "locked_utc"
+    ],
+    "sha256": "aed7845397a7cb7d7631f587d01dbee3ae6bb39d2ad2feb8b1bac33019e4d362"
+  },
+  "research/assurance-resources/review-prompts.csv": {
+    "header": [
+      "provision",
+      "condition_to_check",
+      "evidence_request",
+      "counterexample"
+    ],
+    "sha256": "ebcf26f331e7e26c250686fe9df6707c4ca012399cad93d72cc9fcb2cae0728d"
+  },
+  "research/assurance-resources/review-record.csv": {
+    "header": [
+      "record_id",
+      "event_date",
+      "source_ids",
+      "clause",
+      "code_measures",
+      "provider",
+      "scope_basis",
+      "micro_status",
+      "tier",
+      "evidence_ids",
+      "decision",
+      "reason",
+      "reviewer",
+      "review_status",
+      "supersedes"
+    ],
+    "sha256": "67401f01f59640365e1906325e04a9634ccc2d6be700e610d4d42861e28100c6"
+  },
+  "research/assurance-resources/sources.csv": {
+    "header": [
+      "id",
+      "category",
+      "edition",
+      "source",
+      "use",
+      "access"
+    ],
+    "sha256": "f0c8cce26870de88eeb8819f291b0cfc19213dbf2e022df41841b85d533fa2a3"
+  },
+  "research/master-register.csv": {
+    "header": [
+      "study_id",
+      "study",
+      "priority",
+      "stage",
+      "evidence_reported",
+      "critical_gap",
+      "proposed_aios_work",
+      "proposed_aut_check",
+      "acceptance_evidence",
+      "next_dependency",
+      "resource_ids",
+      "proposal",
+      "review_date"
+    ],
+    "sha256": "d37611044fc46a7503a5bed8604f9f687b5fcdef4aa9c1076ad22a67fca6e3ca"
+  },
+  "research/resources/dataset-receipts.csv": {
+    "header": [
+      "id",
+      "file",
+      "bytes",
+      "sha256",
+      "url",
+      "scope"
+    ],
+    "sha256": "c2ed180341a1a95683a8921408e0f4ac478c118cdecc21a905a10dc254e4836e"
+  },
+  "research/resources/literature.csv": {
+    "header": [
+      "register_id",
+      "studies",
+      "title",
+      "source",
+      "stage",
+      "comparison",
+      "publication_date",
+      "venue",
+      "first_author_family",
+      "query_title",
+      "acquisition",
+      "next_check"
+    ],
+    "sha256": "e5b42538edff53992beb475efa465a5bfb3e6e4133df23c580de7a345ef3e0ce"
+  },
+  "research/resources/receipts.csv": {
+    "header": [
+      "resource_id",
+      "source_url",
+      "version",
+      "effective_date",
+      "retrieved_utc",
+      "sha256",
+      "private_location",
+      "permitted_use",
+      "indexing_review",
+      "reviewer",
+      "status",
+      "limitations"
+    ],
+    "sha256": "0a4fd7661e5cc8af1db60097d4efcfac2092c141c658b8f6abfe695a3487b38f"
+  },
+  "research/resources/register.csv": {
+    "header": [
+      "id",
+      "category",
+      "source",
+      "studies",
+      "priority",
+      "research_use",
+      "url",
+      "source_access",
+      "rights_review",
+      "recorded",
+      "local_status",
+      "private_store_key",
+      "evidence_or_next_check"
+    ],
+    "sha256": "00036b5218d82519a9576d0f9a530d1df8e605c6721fbb45576f1d5f7112e505"
+  }
+}
