@@ -15,7 +15,7 @@ The public CSV is the programme record. The first action is to recover existing 
 
 ## Work sequence
 
-1. **Recover once.** Reconcile CL-DATA and FM-BASE with existing manifests. Use the Kaggle derivative now for exploration under the [5G plan](assurance-resources/plan.md). The official archive is conditional on temporal, capture-level or official replication claims.
+1. **Reuse existing inputs.** Reconcile CL-DATA and FM-BASE with existing manifests. Use the Kaggle derivative now for exploration under the [5G plan](assurance-resources/plan.md). The official archive is conditional on temporal, capture-level or official replication claims.
 2. **Establish external reference evidence.** Follow the [investigation review protocol](assurance-resources/independent-review.md). Agree the research question, lawful data access and ethics route before recruiting anyone. An independent computer replay establishes portability only.
 3. **Verify operational recovery.** Record the AV-01 end state before relying on distributed execution. Prepare GA-01 and FC-01 materials in parallel. Keep CD-01 at proposal stage until the independent tasks and runner exist.
 4. **Compare fairly.** For each study record the closest competing method, falsifiable hypothesis, primary outcome, exclusions, budget and uncertainty method before unsealing outcomes. Preserve negative results.
@@ -30,6 +30,10 @@ The public CSV is the programme record. The first action is to recover existing 
 | AV-LOG / AV-REF | Recovery receipts and independent task outcomes |
 | GA-CASES / SH-ISO | Blinded governance packets and authorised standards verification |
 | FC-LAB / CD-PAIR | Endpoint acceptance and independent cross-domain task families |
+
+## Resource policy
+
+Use [official public resources](public-resources.md) first. Treat previously used data and lab installations as existing assets. Verify local receipts before requesting replacement material. Check existing weekly ingestion before adding a feed. Separate historical replay from a fresh study.
 
 ## Maintenance
 
