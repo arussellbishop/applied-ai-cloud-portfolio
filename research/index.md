@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Master research register · six studies, dependencies and next actions](master-register.md)
+
 [Current 5G research plan](assurance-resources/plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.
 
 [Regulation 6 evidence worksheet, ISO references and offline tests](assurance-resources/README.md) · [Replication protocol for six research programmes](assurance-resources/protocol.md)

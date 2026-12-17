@@ -1,5 +1,7 @@
 # Six-candidate supervisor review readiness
 
+[Master research register · six studies, dependencies and next actions](master-register.md)
+
 Updated 2026-12-10. Based on the six proposal pages, research index and nine-project roadmap; not a live audit of local artifacts.
 
 | Candidate | Evidence currently reported | Next review deliverable | External or execution dependency |

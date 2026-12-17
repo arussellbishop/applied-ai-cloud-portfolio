@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Master research register · six studies, dependencies and next actions](research/master-register.md)
+
 Applied AI, agentic systems, regulatory assurance and telecommunications
 engineering evidence presented through one recruiter- and supervisor-facing
 portfolio. Each project is labelled as implemented engineering, executed test,
