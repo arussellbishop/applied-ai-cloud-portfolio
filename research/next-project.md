@@ -2,6 +2,8 @@
 
 **Next project · proposed 17 December 2026 · awaiting AIOS/AUT persistence acceptance**
 
+[Academic plan and handover](next-project-plan.md) · [Separate requirements register · VD-01–24](next-project-requirements.csv)
+
 [Research dashboard](master-register.md) · [Autonomous verification](phd-candidate-autonomous-verification.md) · [Cross-domain discovery](phd-candidate-cross-domain-discovery.md)
 
 ## Research question
