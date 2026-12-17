@@ -1,5 +1,7 @@
 # When can a 5G alert support a regulatory assessment?
 
+[Current 5G research plan](plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.
+
 A flow classifier flags an anomaly. The reviewer still needs to know which function was involved, whether the provider falls within scope and what happened after the alert. For 6(2)(b), an investigation record and its disposition help answer that last question. A probability alone cannot.
 
 ## Materials for review • 16 December 2026
