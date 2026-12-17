@@ -1,0 +1,7 @@
+"register_id","studies","title","source","stage","comparison"
+"AV","AV-01|CL-01","Selective Classification for Deep Neural Networks","https://arxiv.org/abs/1705.08500","Seed only","Compare coverage and selective error"
+"GA","GA-01|CL-01","ARCCS EMNLP 2026 demonstration","https://aclanthology.org/2026.emnlp-demos.10/","Seed only","Document-only comparator"
+"FC","FC-01","VoiceBench","https://arxiv.org/abs/2410.17196","Seed only","Benchmark voice evaluation design"
+"FM","FM-01","Forecasting Principles and Practice 3e section 5.10","https://otexts.com/fpptr/tscv.html","Seed only","Rolling forecast origins"
+"CD","CD-01","A Survey on Negative Transfer","https://arxiv.org/abs/2009.00909","Seed only","Define harmful transfer against baseline"
+"LIT5G","CL-01","5G-NIDD dataset descriptor (2025)","https://doi.org/10.1109/IEEEDATA.2025.3592888","Seed only","Compare Table XIII against the derivative"
