@@ -74,3 +74,5 @@ Before any held-out run, record candidate/protocol revision, artifact manifest h
 - 2026-12-17: FC-01 six benchmark bibliographic records rechecked and transient-effect audit proposed (8e907f04773af5c6fc77a17f816b674c9a9c5e78); exact candidate commit readback verified. ASRU publisher full text and benchmark licences pending. No experiments or readiness upgrade. Next rotation: 5G archive availability or cross-domain independent fixture admission. No local execution; watch/email outputs not inspected.
 
 - 2026-12-17 · FM-01 local backfill reported through 11 December (880 rows). Follow the [dashboard](master-register.md) for verification. No independent scoring or readiness upgrade.
+
+- 2026-12-19: AV-01 Nigel offline cooperation contract initially accepted a substituted scope on retry; corrected immutable task contract, 15/15 development checks passed. See [examiner review](examiner-review.md). Actual identity, restart, independent outcome and controlled comparison remain open; no readiness promotion.
