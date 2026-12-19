@@ -1,6 +1,6 @@
 # Research dashboard · six doctoral studies
 
-[Critical doctoral evidence review and immediate remediation](examiner-review.md) · 19 December 2026. Two lead investigations (CL-01, FM-01), AV-01 development study; other projects support or remain on hold. The CL-01 public software replay and same-information comparator audit are executed: a simple seven-condition gate matches all ten authored cases, and all seven predicate omissions were detected. No independent legal effectiveness or novelty claim follows. Read the examiner review before advancing any maturity claim; use existing study IDs and jobs.
+[Nasty Nigel — Virtual Critical Examiner: critical review and immediate remediation](examiner-review.md) · 19 December 2026. Two lead investigations (CL-01, FM-01), AV-01 development study; other projects support or remain on hold. The CL-01 public software replay and same-information comparator audit are executed: a simple seven-condition gate matches all ten authored cases, and all seven predicate omissions were detected. No independent legal effectiveness or novelty claim follows. Apply Nigel's review contract before advancing any maturity claim; record only substantive changes in existing study IDs and jobs. Nigel is an internal AI reviewer, not independent human assessment.
 
 **Next project after AIOS/AUT persistence acceptance** · [Verifiable autonomous discovery on resource-constrained systems](next-project.md) · Future proposal, pending activation.
 
