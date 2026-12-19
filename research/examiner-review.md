@@ -108,3 +108,6 @@ Prepare one brief decision sheet: choose research question, challenge closest pr
 
 ## Next update
 Record measured evidence, method, date, reviewer/source independence and limitations. Reopen a gate when contradictions appear. Do not increase maturity scores for new documentation, dashboards, or merely passed regression tests. Reassess after a substantive independent result.
+
+## Cooperation pilot diagnostic — 19 December 2026
+[AV-01 cooperation supplement](phd-candidate-autonomous-verification.md#2026-12-19--nigelsupervisor-cooperation-experiment-av-01-extension) and [offline contract fixture](nigel_contract_test.py): 13/13 development tests passed. **PASS-BOUNDED** for authored in-memory transition invariants only. **REVISE** for local integration, authenticated roles, durable restart, independently validated outcomes and equal-budget experiment. Nigel must not approve his own verdict. No increase in maturity score.
