@@ -15,11 +15,11 @@ def digest(s):
 @dataclass
 class Gate:
     task: str
+    contract: str
     max_revisions: int = 2
     attempt: int = 0
     state: str = "ASSIGNED"
     artifact: str = ""
-    contract: str = ""
     seen: dict = field(default_factory=dict)
     log: list = field(default_factory=list)
 
@@ -37,7 +37,9 @@ class Gate:
             if not all(len(x) == 64 and all(c in "0123456789abcdef" for c in x)
                        for x in (artifact, contract)):
                 raise ValueError("missing artifact or contract digest")
-            self.artifact, self.contract = artifact, contract
+            if contract != self.contract:
+                raise ValueError("task contract changed")
+            self.artifact = artifact
             self.state = "SUBMITTED"
         else:
             if (artifact, contract) != (self.artifact, self.contract):
@@ -53,7 +55,7 @@ class Gate:
             elif role == "supervisor" and kind == "REASSIGN" and self.state == "CORRECTION":
                 self.attempt += 1
                 self.state = "ASSIGNED"
-                self.artifact = self.contract = ""
+                self.artifact = ""
             elif role == "oracle" and kind in ("CHECK_PASS", "CHECK_FAIL") and self.state == "VERIFY_PENDING":
                 if not note:
                     raise ValueError("verifier receipt required")
@@ -68,8 +70,8 @@ class Gate:
 
 class DevelopmentContractTests(unittest.TestCase):
     def setUp(self):
-        self.g = Gate("AV-NIGEL-DEV-01")
         self.a, self.c = digest("artifact"), digest("contract")
+        self.g = Gate("AV-NIGEL-DEV-01", self.c)
     def e(self, ident, role, kind, n=0, a=None, note="receipt"):
         return self.g.event(ident, role, kind, n, self.a if a is None else a, self.c, note)
     def submit(self):
@@ -133,6 +135,17 @@ class DevelopmentContractTests(unittest.TestCase):
         self.e("p", "nigel", "PASS-BOUNDED")
         with self.assertRaises(ValueError):
             self.e("o", "oracle", "CHECK_PASS", note="")
+    def test_initial_contract_cannot_be_substituted(self):
+        with self.assertRaises(ValueError):
+            self.g.event("s", "worker", "SUBMIT", 0, self.a, digest("easier"))
+    def test_retry_contract_cannot_be_substituted(self):
+        self.submit()
+        self.e("r", "nigel", "REVISE")
+        self.e("q", "supervisor", "REASSIGN")
+        with self.assertRaises(ValueError):
+            self.g.event("s2", "worker", "SUBMIT", 1, self.a, digest("easier"))
+        self.e("s3", "worker", "SUBMIT", n=1)
+        self.assertEqual(self.g.state, "SUBMITTED")
     def test_log_serialisable(self):
         self.submit()
         self.e("p", "nigel", "PASS-BOUNDED")
