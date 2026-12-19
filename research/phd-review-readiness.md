@@ -14,6 +14,8 @@ Updated 2026-12-10. Based on the six proposal pages, research index and nine-pro
 | [Financial model risk](phd-candidate-financial-model-risk.md) | Completed MSc and reported clean replay | FM-01 second-stage independent leakage/scoring admission controls drafted; independent execution pending | Lawful fresh data; SHAP schema reconciliation; sufficient fresh weeks |
 
 ## Review gates
+[Nasty Nigel — virtual critical examiner](examiner-review.md) applies a critical pass before any readiness promotion. Use REJECT, REVISE, PASS-BOUNDED or EXTERNAL-REVIEW-REQUIRED for a specific claim; a separate AI review is not independent human validation. Record exact evidence, strongest comparator, limitations and existing study acceptance criteria. No new framework or scheduler.
+
 For each candidate: clear question and scope; verified literature and competing methods; conditional contribution; reproducible protocol and metrics; evidence inventory with provenance; resources and feasibility; ethics and limitations; indicative work programme and supervision requirements. Supervisor review readiness is distinct from successful experimental validation and doctoral acceptance. No candidate is marked fully ready against this expanded checklist yet.
 
 Evidence labels: proposed (not executed), imported (not independently reproduced), executed (recorded run), independently verified (separate outcome check). Historical claims in linked pages retain their original status; this tracker does not certify them.
