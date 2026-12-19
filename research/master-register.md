@@ -1,5 +1,7 @@
 # Research dashboard · six doctoral studies
 
+[Critical doctoral evidence review and immediate remediation](examiner-review.md) · 19 December 2026. Two lead investigations (CL-01, FM-01), AV-01 development study; other projects support or remain on hold. The CL-01 public software replay and same-information comparator audit are executed: a simple seven-condition gate matches all ten authored cases, and all seven predicate omissions were detected. No independent legal effectiveness or novelty claim follows. Read the examiner review before advancing any maturity claim; use existing study IDs and jobs.
+
 **Next project after AIOS/AUT persistence acceptance** · [Verifiable autonomous discovery on resource-constrained systems](next-project.md) · Future proposal, pending activation.
 
 [Academic plan and handover](next-project-plan.md) · [Separate requirements register · VD-01–24](next-project-requirements.csv)
