@@ -16,6 +16,7 @@ class ResearchPublication(unittest.TestCase):
             (root / 'research').mkdir()
             script = root / 'scripts/validate_publication.py'
             shutil.copyfile(Path(__file__).with_name(script.name), script)
+            shutil.copyfile(Path(__file__).with_name('review_research_manifest.py'), root / 'scripts' / 'review_research_manifest.py')
             (root / 'research' / name).write_text(value)
             digest = hashlib.sha256((approved or value).encode()).hexdigest()
             script.with_name('reviewed_research.json').write_text(json.dumps({

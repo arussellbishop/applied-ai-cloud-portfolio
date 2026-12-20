@@ -4,6 +4,7 @@ import sys
 import csv
 import hashlib
 import json
+from review_research_manifest import inspect_csv
 
 root = Path(__file__).resolve().parents[1]
 text_files = [p for p in root.rglob('*') if p.is_file() and '.git' not in p.parts and '.terraform' not in p.parts and 'node_modules' not in p.parts]
@@ -36,20 +37,10 @@ def reviewed_csv(path):
     if not record or path.is_symlink() or path.resolve() != path:
         return False
     try:
-        with path.open(encoding='utf-8', newline='') as stream:
-            rows = csv.reader(stream, strict=True)
-            header = next(rows, None)
-            if not header or header != record['header']:
-                return False
-            for row in rows:
-                if len(row) != len(header) or any(
-                    cell.lstrip().startswith(('=', '+', '-', '@')) or
-                    any(ch in cell for ch in ('\x00', '\r', '\n')) for cell in row
-                ):
-                    return False
-    except (UnicodeError, csv.Error, OSError):
+        header, digest = inspect_csv(path)
+    except (UnicodeError, csv.Error, OSError, ValueError):
         return False
-    return hashlib.sha256(path.read_bytes()).hexdigest() == record['sha256']
+    return header == record['header'] and digest == record['sha256']
 
 
 
