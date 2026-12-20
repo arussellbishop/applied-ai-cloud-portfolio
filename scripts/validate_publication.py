@@ -34,7 +34,7 @@ manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_pat
 def reviewed_csv(path):
     relative = path.relative_to(root).as_posix()
     record = manifest.get(relative)
-    if not record or path.is_symlink() or path.resolve() != path:
+    if not record or path.is_symlink():
         return False
     try:
         header, digest = inspect_csv(path)
