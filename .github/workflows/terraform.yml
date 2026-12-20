@@ -26,6 +26,7 @@ jobs:
         run: |
           terraform fmt -check -recursive terraform
           python3 scripts/check_iac.py
+          python3 scripts/review_research_manifest.py --check
           python3 scripts/validate_publication.py
       - name: Initialize without backend or credentials
         run: terraform -chdir=terraform/environments/${{ matrix.cloud }} init -backend=false -input=false -lockfile=readonly
