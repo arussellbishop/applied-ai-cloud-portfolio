@@ -13,6 +13,7 @@ class PublicationBoundary(unittest.TestCase):
             root = Path(temporary)
             (root / 'scripts').mkdir()
             shutil.copy2(SCANNER, root / 'scripts/validate_publication.py')
+            shutil.copy2(Path(__file__).with_name('review_research_manifest.py'), root / 'scripts/review_research_manifest.py')
             path = root / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(value)
