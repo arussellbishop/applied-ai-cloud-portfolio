@@ -9,6 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
+      - run: python scripts/review_research_manifest.py --check
       - run: python scripts/validate_publication.py
       - name: Validate Markdown, HTML, anchors and site mirrors
         run: python scripts/validate_links.py
