@@ -34,19 +34,13 @@ manifest = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_pat
 def reviewed_csv(path):
     relative = path.relative_to(root).as_posix()
     record = manifest.get(relative)
-    if not record:
-        return False, 'missing-manifest-entry'
-    if path.is_symlink():
-        return False, 'symlink'
+    if not record or path.is_symlink() or path.resolve() != path:
+        return False
     try:
         header, digest = inspect_csv(path)
-    except (UnicodeError, csv.Error, OSError, ValueError) as exc:
-        return False, 'invalid-csv-' + type(exc).__name__
-    if header != record['header']:
-        return False, 'schema-mismatch'
-    if digest != record['sha256']:
-        return False, 'sha256-mismatch'
-    return True, 'ok'
+    except (UnicodeError, csv.Error, OSError, ValueError):
+        return False
+    return header == record['header'] and digest == record['sha256']
 
 
 
@@ -94,10 +88,9 @@ for p in root.rglob('*'):
         )
         reviewed_data = any(str(p.relative_to(root)).startswith(prefix) for prefix in reviewed_data_prefixes)
         if p.suffix.lower() == '.csv' and p.relative_to(root).parts[0] == 'research':
-            reviewed_data, review_reason = reviewed_csv(p)
+            reviewed_data = reviewed_csv(p)
         if p.suffix.lower() in {'.csv', '.parquet', '.sqlite', '.db', '.zip', '.tar', '.gz', '.log', '.bak'} and not reviewed_data:
-            suffix = f' ({review_reason})' if p.suffix.lower() == '.csv' and p.relative_to(root).parts[0] == 'research' else ''
-            errors.append(f'unreviewed-data-or-debug-artifact: {p.relative_to(root)}{suffix}')
+            errors.append(f'unreviewed-data-or-debug-artifact: {p.relative_to(root)}')
 if errors:
     print('\n'.join(errors))
     sys.exit(1)
