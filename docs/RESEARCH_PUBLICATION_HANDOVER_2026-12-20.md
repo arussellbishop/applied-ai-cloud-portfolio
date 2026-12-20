@@ -7,7 +7,7 @@ On branch `portfolio-audit-staging`, the 19 December CI run rejected `research/n
 ## Correction
 
 - Verified the CSV header and strict-row shape.
-- Recorded SHA-256: `5c22c3d27fb8db24aca996635a7bd0892e0329245df86ec024ef10c38a59e8f7`.
+- Recorded SHA-256: `19af4ea91000fabf6b3ba4ded7f7a58bde0e409cde78d9623844086a1cf1753f`.
 - Added a controlled manifest checker and explicit reviewer-gated recorder.
 - Added regression tests for missing, stale, unsafe and orphan manifest entries.
 - Added the checker to the quality workflow before publication validation.
