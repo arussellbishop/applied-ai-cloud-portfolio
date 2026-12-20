@@ -71,3 +71,8 @@ Reviewed 10 research CSV files including the regulatory crosswalk restored from 
 For any changed CSV inspect the diff for sensitive data, check the schema and record the reviewed SHA-256 in the manifest in the same commit. Keep completed private forms outside Git. Run `python scripts/validate_publication.py` and `python -m unittest discover -s scripts`. Confirm all workflow conclusions before marking a release verified.
 
 Verified on 17 December 2026 for commit `31a52f046126`. All four workflows passed — [documentation](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/runs/50089830736) · [container-config](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/runs/50089830805) · [security](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/runs/50089830786) · [quality](https://github.com/arussellbishop/applied-ai-cloud-portfolio/actions/runs/50089830720). Terraform used offline plans for AWS, Azure and GCP. Live deployment remains outside this check.
+
+
+## Publication manifest correction · 20 December 2026
+
+The staging CI failure on `research/next-project-requirements.csv` was caused by an automated research update adding the CSV without updating `scripts/reviewed_research.json`. The CSV is now schema-checked and recorded with SHA-256 `5c22c3d27fb8db24aca996635a7bd0892e0329245df86ec024ef10c38a59e8f7`. The controlled `scripts/review_research_manifest.py` check runs before publication validation; its recorder requires an explicit reviewer and replacement flag for changed files. No private records, credentials, cloud activation or research claims were changed.

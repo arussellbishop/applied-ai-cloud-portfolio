@@ -143,5 +143,19 @@
       "review_limit"
     ],
     "sha256": "aa306045174080c0dd575a181fa2f83c34a835ec01c7a3b27e2914e9fc144c91"
+  },
+  "research/next-project-requirements.csv": {
+    "header": [
+      "id",
+      "accountable_role",
+      "requirement",
+      "acceptance_evidence",
+      "depends_on",
+      "status",
+      "evidence_ref",
+      "reviewed_on",
+      "blocker_or_next_action"
+    ],
+    "sha256": "5c22c3d27fb8db24aca996635a7bd0892e0329245df86ec024ef10c38a59e8f7"
   }
 }
