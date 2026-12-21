@@ -1,0 +1,93 @@
+CL-01 retrieved subset replay
+25 references, 10 rows, 12 synthetic checks passed
+SYN-03 REQUEST_EVIDENCE CHECK_MEASURE_DATES
+SYN-04 HUMAN_REVIEW CHECK_MEASURE_DATES
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+{'score_only': {'referred': 9, 'unsupported': 8, 'missed': 1}, 'fields_only': {'referred': 9, 'unsupported': 7, 'missed': 0}, 'contextual': {'referred': 2, 'unsupported': 0, 'missed': 0}}
+128 combinations agree. Positive witness and mutation detected.
+
+AV-01 Nigel replay
+test_duplicate_replay (__main__.DevelopmentContractTests.test_duplicate_replay) ... ok
+test_event_collision (__main__.DevelopmentContractTests.test_event_collision) ... ok
+test_external_review_stops_loop (__main__.DevelopmentContractTests.test_external_review_stops_loop) ... ok
+test_initial_contract_cannot_be_substituted (__main__.DevelopmentContractTests.test_initial_contract_cannot_be_substituted) ... ok
+test_log_serialisable (__main__.DevelopmentContractTests.test_log_serialisable) ... ok
+test_nigel_cannot_act_as_oracle (__main__.DevelopmentContractTests.test_nigel_cannot_act_as_oracle) ... ok
+test_no_actionable_objection (__main__.DevelopmentContractTests.test_no_actionable_objection) ... ok
+test_oracle_fail_overrides_nigel (__main__.DevelopmentContractTests.test_oracle_fail_overrides_nigel) ... ok
+test_pass_requires_oracle (__main__.DevelopmentContractTests.test_pass_requires_oracle) ... ok
+test_retry_contract_cannot_be_substituted (__main__.DevelopmentContractTests.test_retry_contract_cannot_be_substituted) ... ok
+test_revision_cap (__main__.DevelopmentContractTests.test_revision_cap) ... ok
+test_stale_review_rejected (__main__.DevelopmentContractTests.test_stale_review_rejected) ... ok
+test_verifier_receipt_required (__main__.DevelopmentContractTests.test_verifier_receipt_required) ... ok
+test_worker_cannot_self_accept (__main__.DevelopmentContractTests.test_worker_cannot_self_accept) ... ok
+test_wrong_digest_rejected (__main__.DevelopmentContractTests.test_wrong_digest_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK
+
+Shared interpretation probe
+{
+  "majority": {
+    "exact": 3,
+    "n": 12,
+    "definitive": 9,
+    "wrong_definitive": 7,
+    "unsafe_positive": 7,
+    "positive_recall_num": 1,
+    "positive_recall_den": 2,
+    "contestable_correct": 0,
+    "contestable_total": 2
+  },
+  "unanimity": {
+    "exact": 3,
+    "n": 12,
+    "definitive": 8,
+    "wrong_definitive": 6,
+    "unsafe_positive": 6,
+    "positive_recall_num": 1,
+    "positive_recall_den": 2,
+    "contestable_correct": 0,
+    "contestable_total": 2
+  },
+  "source_checked_no_dependence": {
+    "exact": 7,
+    "n": 12,
+    "definitive": 7,
+    "wrong_definitive": 4,
+    "unsafe_positive": 4,
+    "positive_recall_num": 1,
+    "positive_recall_den": 2,
+    "contestable_correct": 1,
+    "contestable_total": 2
+  },
+  "simple_same_information_gate": {
+    "exact": 10,
+    "n": 12,
+    "definitive": 6,
+    "wrong_definitive": 2,
+    "unsafe_positive": 2,
+    "positive_recall_num": 2,
+    "positive_recall_den": 2,
+    "contestable_correct": 1,
+    "contestable_total": 2
+  },
+  "structured_dependency_gate": {
+    "exact": 10,
+    "n": 12,
+    "definitive": 6,
+    "wrong_definitive": 2,
+    "unsafe_positive": 2,
+    "positive_recall_num": 2,
+    "positive_recall_den": 2,
+    "contestable_correct": 1,
+    "contestable_total": 2
+  }
+}
+Checks 26 / 26
