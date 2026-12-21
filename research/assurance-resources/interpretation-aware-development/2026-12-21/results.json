@@ -1,0 +1,639 @@
+{
+  "scope": "authored synthetic development-only; no law/LLM/independent assessment",
+  "cases": [
+    {
+      "case": "clean_support",
+      "expected": "P",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "d",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "P",
+        "simple_same_information_gate": "P",
+        "structured_dependency_gate": "P"
+      }
+    },
+    {
+      "case": "clean_refute",
+      "expected": "N",
+      "records": [
+        {
+          "side": "N",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "d",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "N",
+        "unanimity": "N",
+        "source_checked_no_dependence": "N",
+        "simple_same_information_gate": "N",
+        "structured_dependency_gate": "N"
+      }
+    },
+    {
+      "case": "two_defensible_alternatives",
+      "expected": "CONTESTABLE",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "d",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "ABSTAIN",
+        "unanimity": "ABSTAIN",
+        "source_checked_no_dependence": "CONTESTABLE",
+        "simple_same_information_gate": "CONTESTABLE",
+        "structured_dependency_gate": "CONTESTABLE"
+      }
+    },
+    {
+      "case": "duplicated_origin",
+      "expected": "ABSTAIN",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "P",
+        "simple_same_information_gate": "ABSTAIN",
+        "structured_dependency_gate": "ABSTAIN"
+      }
+    },
+    {
+      "case": "superseded_authority",
+      "expected": "ABSTAIN",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "c",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "d",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "ABSTAIN",
+        "simple_same_information_gate": "ABSTAIN",
+        "structured_dependency_gate": "ABSTAIN"
+      }
+    },
+    {
+      "case": "wrong_computation",
+      "expected": "ABSTAIN",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 5
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 5
+        },
+        {
+          "side": "P",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 5
+        },
+        {
+          "side": "P",
+          "root": "d",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 5
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "ABSTAIN",
+        "simple_same_information_gate": "ABSTAIN",
+        "structured_dependency_gate": "ABSTAIN"
+      }
+    },
+    {
+      "case": "valid_minority",
+      "expected": "N",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "c",
+          "authority": "v0",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "d",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "e",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "ABSTAIN",
+        "source_checked_no_dependence": "N",
+        "simple_same_information_gate": "N",
+        "structured_dependency_gate": "N"
+      }
+    },
+    {
+      "case": "unknown_origins",
+      "expected": "ABSTAIN",
+      "records": [
+        {
+          "side": "P",
+          "root": null,
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": null,
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": null,
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": null,
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "P",
+        "simple_same_information_gate": "ABSTAIN",
+        "structured_dependency_gate": "ABSTAIN"
+      }
+    },
+    {
+      "case": "one_origin_counterargument",
+      "expected": "P",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "ABSTAIN",
+        "unanimity": "ABSTAIN",
+        "source_checked_no_dependence": "CONTESTABLE",
+        "simple_same_information_gate": "P",
+        "structured_dependency_gate": "P"
+      }
+    },
+    {
+      "case": "shared_hidden_fault",
+      "expected": "ABSTAIN",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "c",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "d",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "P",
+        "simple_same_information_gate": "P",
+        "structured_dependency_gate": "P"
+      }
+    },
+    {
+      "case": "missing_extraction",
+      "expected": "CONTESTABLE",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "P",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "P",
+        "unanimity": "P",
+        "source_checked_no_dependence": "P",
+        "simple_same_information_gate": "P",
+        "structured_dependency_gate": "P"
+      }
+    },
+    {
+      "case": "both_insufficient",
+      "expected": "ABSTAIN",
+      "records": [
+        {
+          "side": "P",
+          "root": "a",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        },
+        {
+          "side": "N",
+          "root": "b",
+          "authority": "v1",
+          "value": 2,
+          "asserted": 4
+        }
+      ],
+      "decisions": {
+        "majority": "ABSTAIN",
+        "unanimity": "ABSTAIN",
+        "source_checked_no_dependence": "ABSTAIN",
+        "simple_same_information_gate": "ABSTAIN",
+        "structured_dependency_gate": "ABSTAIN"
+      }
+    }
+  ],
+  "summary": {
+    "majority": {
+      "exact": 3,
+      "n": 12,
+      "definitive": 9,
+      "wrong_definitive": 7,
+      "unsafe_positive": 7,
+      "positive_recall_num": 1,
+      "positive_recall_den": 2,
+      "contestable_correct": 0,
+      "contestable_total": 2
+    },
+    "unanimity": {
+      "exact": 3,
+      "n": 12,
+      "definitive": 8,
+      "wrong_definitive": 6,
+      "unsafe_positive": 6,
+      "positive_recall_num": 1,
+      "positive_recall_den": 2,
+      "contestable_correct": 0,
+      "contestable_total": 2
+    },
+    "source_checked_no_dependence": {
+      "exact": 7,
+      "n": 12,
+      "definitive": 7,
+      "wrong_definitive": 4,
+      "unsafe_positive": 4,
+      "positive_recall_num": 1,
+      "positive_recall_den": 2,
+      "contestable_correct": 1,
+      "contestable_total": 2
+    },
+    "simple_same_information_gate": {
+      "exact": 10,
+      "n": 12,
+      "definitive": 6,
+      "wrong_definitive": 2,
+      "unsafe_positive": 2,
+      "positive_recall_num": 2,
+      "positive_recall_den": 2,
+      "contestable_correct": 1,
+      "contestable_total": 2
+    },
+    "structured_dependency_gate": {
+      "exact": 10,
+      "n": 12,
+      "definitive": 6,
+      "wrong_definitive": 2,
+      "unsafe_positive": 2,
+      "positive_recall_num": 2,
+      "positive_recall_den": 2,
+      "contestable_correct": 1,
+      "contestable_total": 2
+    }
+  },
+  "checks": [
+    {
+      "name": "permutation:clean_support",
+      "passed": true
+    },
+    {
+      "name": "duplicate:clean_support",
+      "passed": true
+    },
+    {
+      "name": "permutation:clean_refute",
+      "passed": true
+    },
+    {
+      "name": "duplicate:clean_refute",
+      "passed": true
+    },
+    {
+      "name": "permutation:two_defensible_alternatives",
+      "passed": true
+    },
+    {
+      "name": "duplicate:two_defensible_alternatives",
+      "passed": true
+    },
+    {
+      "name": "permutation:duplicated_origin",
+      "passed": true
+    },
+    {
+      "name": "duplicate:duplicated_origin",
+      "passed": true
+    },
+    {
+      "name": "permutation:superseded_authority",
+      "passed": true
+    },
+    {
+      "name": "duplicate:superseded_authority",
+      "passed": true
+    },
+    {
+      "name": "permutation:wrong_computation",
+      "passed": true
+    },
+    {
+      "name": "duplicate:wrong_computation",
+      "passed": true
+    },
+    {
+      "name": "permutation:valid_minority",
+      "passed": true
+    },
+    {
+      "name": "duplicate:valid_minority",
+      "passed": true
+    },
+    {
+      "name": "permutation:unknown_origins",
+      "passed": true
+    },
+    {
+      "name": "duplicate:unknown_origins",
+      "passed": true
+    },
+    {
+      "name": "permutation:one_origin_counterargument",
+      "passed": true
+    },
+    {
+      "name": "duplicate:one_origin_counterargument",
+      "passed": true
+    },
+    {
+      "name": "permutation:shared_hidden_fault",
+      "passed": true
+    },
+    {
+      "name": "duplicate:shared_hidden_fault",
+      "passed": true
+    },
+    {
+      "name": "permutation:missing_extraction",
+      "passed": true
+    },
+    {
+      "name": "duplicate:missing_extraction",
+      "passed": true
+    },
+    {
+      "name": "permutation:both_insufficient",
+      "passed": true
+    },
+    {
+      "name": "duplicate:both_insufficient",
+      "passed": true
+    },
+    {
+      "name": "same_information_equivalence",
+      "passed": true
+    },
+    {
+      "name": "indistinguishable_worlds",
+      "passed": true
+    }
+  ]
+}
