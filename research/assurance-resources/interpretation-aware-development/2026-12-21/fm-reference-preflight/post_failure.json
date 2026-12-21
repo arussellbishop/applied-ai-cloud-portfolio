@@ -1,0 +1,21 @@
+{
+  "scope": "post-failure development diagnostic; original fail retained",
+  "trailing_indices": [
+    1,
+    2,
+    3
+  ],
+  "centered_indices": [
+    2,
+    3,
+    4
+  ],
+  "original_trailing": "2/3",
+  "original_centered": "2/3",
+  "future_mutated_trailing": "2/3",
+  "future_mutated_centered": "1/3",
+  "same_original_value": true,
+  "causal_prefix_invariance": true,
+  "noncausal_future_dependence": true,
+  "index_violation": true
+}
