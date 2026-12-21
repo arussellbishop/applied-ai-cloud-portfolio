@@ -1,5 +1,7 @@
 # Nasty Nigel — Virtual Critical Examiner
 
+**21 December 2026 — Pending Nigel challenge, not a completed examiner review.** [Owner-approved interpretation-aware legal assurance extension](interpretation-aware-regulatory-assurance.md). Before any maturity or originality claim, challenge overlap with computational legal argumentation, legal interpretation classification, legal hallucination benchmarks, correlated-error work and Byzantine LLM consensus; require independent qualified adjudication of competing legal arguments, fault/dependence assumptions, same-information baselines, and a falsifiable distinction. Invalidate majority-as-truth and specialist-authority substitution. No new scheduler, independent human review, score change or execution authorisation.
+
 19 December 2026 · Internal working assessment for portfolio review, not a university assessment or claim of originality.
 
 ## Nasty Nigel — virtual critical examiner

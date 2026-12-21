@@ -1,5 +1,7 @@
 # Applied AI, Computational Law & Trustworthy Intelligent Systems
 
+[Interpretation-aware fault-tolerant computational legal assurance](interpretation-aware-regulatory-assurance.md) · Owner-approved bounded research direction (21 December 2026) across CL-01 and AV-01, with conditional FM-01 transfer. Legal interpretation is distinct from factual/computational errors and collective agreement. Proposed only; preserves the selected three-project PhD-by-Portfolio priorities.
+
 **Next project after AIOS/AUT persistence acceptance** · [Verifiable autonomous discovery on resource-constrained systems](next-project.md) · Future proposal, pending activation.
 
 [Academic plan and handover](next-project-plan.md) · [Separate requirements register · VD-01–24](next-project-requirements.csv)

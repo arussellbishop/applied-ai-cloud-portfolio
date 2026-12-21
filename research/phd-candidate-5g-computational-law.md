@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: 5G computational law and regulatory assurance
 
+**21 December 2026 — Interpretation-aware extension (proposed, not executed).** [Design and source review](interpretation-aware-regulatory-assurance.md). Regulation 6(2)(b) remains the primary experiment; broader transfer is conditional on source/adjudication admission. Distinguish technical error, factual uncertainty and competing legally defensible arguments about appropriate/proportionate investigative measures; maintain the 10/10 negative comparator result and current source exclusions. No whole-regulation verdict or legal compliance determination.
+
 [Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
 
 [Current 5G research plan](assurance-resources/plan.md) · Use the Kaggle derivative for exploration. Prioritise independent investigation evidence. Official replication remains a separate objective.

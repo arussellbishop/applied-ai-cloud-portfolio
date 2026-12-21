@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: evidence-based autonomous AI verification
 
+**21 December 2026 — Interpretation-aware fault-tolerance extension (registered design).** [Research design and requirements](interpretation-aware-regulatory-assurance.md). Extend the existing verification question later to shared hallucinations, computational/numerical errors, Byzantine equivocation and legitimate interpretive disagreement, without confusing quorum agreement with independent truth. Preserve the already specified 24-task and four-arm Nigel pilot, current authorisation and independent verifier gates; no new scheduler, local activation or demonstrated BFT.
+
 [Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
 
 **Status:** supervisor-ready proposal candidate; not an accepted doctoral

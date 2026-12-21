@@ -1,5 +1,7 @@
 # Doctoral candidate proposal: financial HMM model-risk reliability
 
+**21 December 2026 — Conditional interpretation-aware assurance transfer.** [Cross-project design](interpretation-aware-regulatory-assurance.md). Investigate whether an independently verified numerical HMM output, statistical model risk, evidence uncertainty and defensible regulatory disagreement can be distinguished in financial assurance. Do not change frozen MSc evidence, existing FM-01 fresh-data requirement or priorities; any Guernsey regulatory study requires independently admitted legal sources, qualified review and a separate protocol.
+
 [Doctoral research designs for supervision](doctoral-design.md) · [Recent literature and first comparisons](resources/review-method.md)
 
 **Status:** potential empirical doctoral candidate; strongest completed MSc

@@ -1,5 +1,7 @@
 # Recent literature • search and critical appraisal
 
+**21 December 2026 — Targeted interpretive-assurance discovery supplement.** [Research materials and nearest-prior-art challenges](../interpretation-aware-regulatory-assurance.md) records recent 2023–2026 legal interpretation, argumentation, hallucination, semantic uncertainty and multi-agent fault-tolerance source checks, plus the historical Byzantine foundation separately. These are discovery records, not verified local paper acquisitions or a systematic review. Apply the existing active scholarship window, source-rights and full-text extraction rules; search the intersections explicitly and record contrary findings. Maintain existing resource IDs and current completion priorities.
+
 [Doctoral protocols](../doctoral-design.md) · [Paper-level acquisition register](literature.csv) · [Resource families](register.csv)
 
 **17 December 2026.** The rolling six-year window begins 17 December 2020. This first selection conservatively starts in 2021. Use the dated formal publication for a journal or proceedings article. Link preprints to that record and flag earlier versions. Exclude older standalone papers from the active review. This limit applies to scholarship. Retain applicable laws, standards and historical research observations with their own dates.
