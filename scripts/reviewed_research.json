@@ -132,7 +132,7 @@
       "private_store_key",
       "evidence_or_next_check"
     ],
-    "sha256": "00036b5218d82519a9576d0f9a530d1df8e605c6721fbb45576f1d5f7112e505"
+    "sha256": "47450c90354b127bc4fb368066718bf8d80fd4c767ab7cdead186327313a41cb"
   },
   "research/assurance-resources/crosswalk.csv": {
     "header": [

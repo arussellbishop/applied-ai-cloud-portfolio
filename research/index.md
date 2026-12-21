@@ -43,7 +43,7 @@ descriptions use sanitised summaries only.
 
 ## Supervisors
 
-All six programmes are active doctoral working options, with no principal direction selected. No programme currently claims doctoral originality or completed independent validation.
+All six programmes remain active doctoral options. Internal development prioritises CL-01 and FM-01 as lead supervision proposals and AV-01 as the development study; the other three retain their existing supporting or exploratory roles. No principal direction has been formally selected by a supervisor, and no programme claims doctoral originality or completed independent validation.
 
 ### Supervisor review route (reconciled 2026-12-11)
 

@@ -1,6 +1,6 @@
 # Acquisition dashboard · all six studies
 
-17 December 2026 · [100-entry register](register.csv) · [Literature screening queue](literature.csv) · [Research dashboard](../master-register.md)
+21 December 2026 · [100-entry register](register.csv) · [Literature screening queue](literature.csv) · [Research dashboard](../master-register.md)
 
 **Six prior assets confirmed. Private downloads now cover 11 selected datasets and one partial index.** Checkmarks identify the copy and evidence available. They do not confer scientific validation or permission to redistribute.
 
@@ -36,7 +36,7 @@ All 14 originally requested standards are listed, alongside nine additional stan
 
 - [ ] [ISO/IEC 27001:2022](https://www.iso.org/standard/27001) — CL-01, GA-01, AV-01
 - [ ] [ISO/IEC 27002:2022](https://www.iso.org/standard/75652.html) — CL-01, GA-01, FC-01
-- [ ] [ISO/IEC 27011:2024 and ITU-T X.1051 (06/23)](https://www.itu.int/rec/T-REC-X.1051-202306-I) — CL-01, GA-01, FC-01 · check the ITU edition first
+- [ ] [ISO/IEC 27011:2024 and ITU-T X.1051 (06/23)](https://www.itu.int/rec/T-REC-X.1051-202306-I) — CL-01, GA-01, FC-01 · edition equivalence and authorised PDF access verified 2026-12-21; retained copy/hash still open
 - [ ] [ISO/IEC 27005:2022](https://www.iso.org/cms/live/live/en/sites/isoorg/contents/data/standard/08/05/80585.html?browse=ics) — CL-01, GA-01
 - [ ] [ISO/IEC 42001:2023](https://www.iso.org/standard/42001) — GA-01, CL-01, AV-01
 - [ ] [ISO/IEC 42005:2025](https://www.iso.org/standard/42005) — GA-01, CL-01
@@ -159,3 +159,16 @@ Run `python3 check.py` after collection. It checks private collector receipts ag
 ### CD-01
 
 [ISO/IEC 5338:2023](https://www.iso.org/standard/81118.html) · [ISO/IEC 5259-1:2024](https://www.iso.org/standard/81088.html) · [ISO/IEC 22989:2022](https://www.iso.org/standard/74296.html) · [ISO/IEC 23053:2022](https://www.iso.org/standard/74438.html) · [ISO/IEC TR 24029-1:2021](https://www.iso.org/standard/77609.html) · [NIST AI RMF 1.0](https://www.nist.gov/itl/ai-risk-management-framework) · [W3C PROV-DM](https://www.w3.org/TR/prov-dm/) · [A Survey on Negative Transfer](https://doi.org/10.1109/jas.2022.106004)
+
+
+### 2026-12-21 — ISO27011 access and edition verification
+
+**PASS-BOUNDED (internal critical review):** The [ITU catalogue](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=X.1051) identifies X.1051 (06/2023) as in force and identical to ISO/IEC 27011:2024; the [ISO catalogue](https://www.iso.org/standard/80584.html) identifies edition 3 (March 2024). The ITU lists the former 2016 corrigendum as superseded and no correction to the current edition. [ITU official publication](https://www.itu.int/rec/T-REC-X.1051-202306-I/en) lists an English PDF (595825 bytes, 6 March 2024) as freely available. Selected passages were inspected online; no standard has been retained or republished in Git. No new acquired-copy mark; acquisition totals remain 17/100. The listed size is publisher metadata, not a receipt or file hash.
+
+| Research use | Proposed evidence requirement (not an executed check) |
+|---|---|
+| CL-01, 8.15–8.17 | Printed p. 23 provides telecom retention guidance and refers monitoring/clock controls to ISO/IEC 27002. Require a dated source manifest, retention justification, chronology uncertainty and authenticated evidence origin before investigation-sufficiency scoring. |
+| GA-01, 8.15–8.17 | Evaluate actual control evidence, including log availability and timing; separate guidance from statutory duties and independently measured operating effectiveness. |
+| FC-01, 8.14 | Review redundancy rationale separately from measured service recovery and externally observed duplicate/lost effects. |
+
+[Official PDF, printed p. 23](https://www.itu.int/rec/dologin_pub.asp?id=T-REC-X.1051-202306-I%21%21PDF-E&lang=e&type=items#page=31). An authorised host may retain the available copy privately and record its digest; check the applicable ISO/IEC 27002 edition and any amendments before detailed mapping. Independent legal/technical adjudication remains required. No local action or purchase authorised.
