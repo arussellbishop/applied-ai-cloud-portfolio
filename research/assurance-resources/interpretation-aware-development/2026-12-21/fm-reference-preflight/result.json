@@ -1,0 +1,164 @@
+{
+  "scope": "authored development reference checks only; not the registered pilot",
+  "python": "3.12.16",
+  "manifest_sha256": "a82044680a8b43ba93dad369ff51dcd3e4e11b446c2b901ab2fedbd27bf9ec17",
+  "exact_filter_matches_enumeration": true,
+  "filter": [
+    "18957/88421",
+    "69464/88421"
+  ],
+  "alternative_specification_predictive_difference": [
+    "1065011797/22705628590",
+    "-1065011797/22705628590"
+  ],
+  "rows": [
+    {
+      "id": "centered_feature",
+      "clean": 0.6666666666666666,
+      "fault": 0.6666666666666666,
+      "expected": 0.6666666666666666,
+      "clean_accepted": true,
+      "fault_rejected": false
+    },
+    {
+      "id": "scaling_leakage",
+      "clean": 0.5,
+      "fault": 0.3333333333333333,
+      "expected": 0.5,
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "posterior_leakage",
+      "clean": [
+        0.21439477047307767,
+        0.7856052295269224
+      ],
+      "fault": [
+        0.1202358081526555,
+        0.8797641918473446
+      ],
+      "expected": [
+        0.21439477047307767,
+        0.7856052295269224
+      ],
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "execution_time",
+      "clean": 4,
+      "fault": 3,
+      "expected": 4,
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "feature_schema",
+      "clean": [
+        "return",
+        "volatility"
+      ],
+      "fault": [
+        "volatility",
+        "return"
+      ],
+      "expected": [
+        "return",
+        "volatility"
+      ],
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "missing_forecast",
+      "clean": {
+        "origin": 3,
+        "status": "failed"
+      },
+      "fault": {},
+      "expected": {
+        "origin": 3,
+        "status": "failed"
+      },
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "forecast_index",
+      "clean": 4,
+      "fault": 5,
+      "expected": 4,
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "provenance",
+      "clean": {
+        "at": 3,
+        "data": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "sha256": "fe0536110a2e130e89c137c20b775d9e1fe3fdfbdb0a7f20e7cbe0a1e50b7fda"
+      },
+      "fault": {
+        "at": 3,
+        "data": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "sha256": "fe0536110a2e130e89c137c20b775d9e1fe3fdfbdb0a7f20e7cbe0a1e50b7fda"
+      },
+      "expected": {
+        "origin": 3,
+        "hash": "fe0536110a2e130e89c137c20b775d9e1fe3fdfbdb0a7f20e7cbe0a1e50b7fda"
+      },
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "freshness",
+      "clean": {
+        "at": 3,
+        "data": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "sha256": "fe0536110a2e130e89c137c20b775d9e1fe3fdfbdb0a7f20e7cbe0a1e50b7fda"
+      },
+      "fault": {
+        "at": 2,
+        "data": [
+          0,
+          1,
+          0
+        ],
+        "sha256": "b478c82900a216d741ae56917973ab7e435ca61a52b209649be1150d04f239ef"
+      },
+      "expected": {
+        "origin": 3,
+        "hash": "fe0536110a2e130e89c137c20b775d9e1fe3fdfbdb0a7f20e7cbe0a1e50b7fda"
+      },
+      "clean_accepted": true,
+      "fault_rejected": true
+    },
+    {
+      "id": "scoring",
+      "clean": 1.1931471805599454,
+      "fault": 1.0,
+      "expected": 1.1931471805599454,
+      "clean_accepted": true,
+      "fault_rejected": true
+    }
+  ],
+  "clean_accepted": 10,
+  "fault_rejected": 9,
+  "total": 10
+}
